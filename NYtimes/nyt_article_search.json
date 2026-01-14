@@ -1,0 +1,4247 @@
+[
+  {
+    "abstract": "In a year of continued A.I. progress, “founder mode” drama and a Trump election win, a few tech projects stood out for their clear benefits to humanity.",
+    "byline": {
+      "original": "By Kevin Roose"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "The 2024 Good Tech Awards",
+      "kicker": "the shift",
+      "print_headline": "Good Tech Awards  Of 2024"
+    },
+    "_id": "nyt://article/70d4e401-9684-54b3-9e0e-bdd43f7a31e2",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Social Media",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Research",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Voyager Project",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Colleges and Universities",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "ChatGPT",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Antibiotics",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Space and Astronomy",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Podcasts",
+        "rank": 10
+      },
+      {
+        "name": "Organization",
+        "value": "Bluesky (Social Network)",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "Harvard University",
+        "rank": 12
+      },
+      {
+        "name": "Subject",
+        "value": "Two Thousand Twenty Four",
+        "rank": 13
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Mariano Pascual",
+      "default": {
+        "url": "https://static01.nyt.com/images/2025/01/01/business/00roose-eoy-SUB/00roose-eoy-SUB-articleLarge-v2.jpg",
+        "height": 420,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2025/01/01/business/00roose-eoy-SUB/00roose-eoy-SUB-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-30T17:00:02Z",
+    "section_name": "Technology",
+    "snippet": "In a year of continued A.I. progress, “founder mode” drama and a Trump election win, a few tech projects stood out for their clear benefits to humanity.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/70d4e401-9684-54b3-9e0e-bdd43f7a31e2",
+    "web_url": "https://www.nytimes.com/2024/12/30/technology/good-tech-awards.html",
+    "word_count": 1436
+  },
+  {
+    "abstract": "Steven Rattner recaps a historic year in charts.",
+    "byline": {
+      "original": "By Steven Rattner"
+    },
+    "document_type": "interactive",
+    "headline": {
+      "main": "These 10 Charts Will Help You Understand 2024",
+      "kicker": "",
+      "print_headline": "10 Charts That Explain 2024"
+    },
+    "_id": "nyt://interactive/e72570f2-5665-58ba-ba5c-3eb811eb0912",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Two Thousand Twenty Four",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Election of 2024",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "United States Economy",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Global Warming",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Factories and Manufacturing",
+        "rank": 6
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Illegal Immigration",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "War and Armed Conflicts",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Vivek Thakker",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/20/opinion/20RattnerStill/20RattnerStill-articleLarge.jpg",
+        "height": 401,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/20/opinion/20RattnerStill/20RattnerStill-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "",
+    "print_page": "12",
+    "print_section": "SR",
+    "pub_date": "2024-12-29T06:00:01Z",
+    "section_name": "Opinion",
+    "snippet": "Steven Rattner recaps a historic year in charts.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Interactive Feature",
+    "uri": "nyt://interactive/e72570f2-5665-58ba-ba5c-3eb811eb0912",
+    "web_url": "https://www.nytimes.com/interactive/2024/12/29/opinion/year-in-charts-2024.html",
+    "word_count": 843
+  },
+  {
+    "abstract": "The biggest thing holding America back from dominance in artificial intelligence is the country’s inability to keep up with the demand for electricity.",
+    "byline": {
+      "original": "By Azeem Azhar"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "The 19th-Century Technology That Threatens A.I.",
+      "kicker": "Guest Essay",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/8769b51a-4ee0-5613-94d2-e7e6f0026aef",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Electric Light and Power",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Data Centers",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Infrastructure (Public Works)",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Regulation and Deregulation of Industry",
+        "rank": 5
+      },
+      {
+        "name": "Location",
+        "value": "United States",
+        "rank": 6
+      },
+      {
+        "name": "Location",
+        "value": "China",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Alternative and Renewable Energy",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 10
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Illustration by Kristie Bailey/The New York Times. Photographs by Getty Images.",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/28/opinion/28Azhar/28Azhar-articleLarge.png",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/28/opinion/28Azhar/28Azhar-thumbStandard.png",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "OpEd",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-28T12:00:03Z",
+    "section_name": "Opinion",
+    "snippet": "The biggest thing holding America back from dominance in artificial intelligence is the country’s inability to keep up with the demand for electricity.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Op-Ed",
+    "uri": "nyt://article/8769b51a-4ee0-5613-94d2-e7e6f0026aef",
+    "web_url": "https://www.nytimes.com/2024/12/28/opinion/ai-electricity-power-plants.html",
+    "word_count": 998
+  },
+  {
+    "abstract": "OpenAI said it would be restructured as a public benefit corporation, and that the nonprofit that controls the organization would receive shares in the new company.",
+    "byline": {
+      "original": "By Cade Metz"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "OpenAI Details Plans for Becoming a For-Profit Company",
+      "kicker": "",
+      "print_headline": "New Plan For Future Of Open AI Is Revealed"
+    },
+    "_id": "nyt://article/efe0f07a-784b-587f-9144-0c119ee1767a",
+    "keywords": [
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Nonprofit Organizations",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Corporations",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "OpenAI offices in San Francisco. The company’s leaders have been privately discussing a change in its corporate structure for several months.",
+      "credit": "Jason Henry for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/27/multimedia/27openai-zvgw/27openai-zvgw-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/27/multimedia/27openai-zvgw/27openai-zvgw-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "5",
+    "print_section": "B",
+    "pub_date": "2024-12-27T13:00:05Z",
+    "section_name": "Technology",
+    "snippet": "OpenAI said it would be restructured as a public benefit corporation, and that the nonprofit that controls the organization would receive shares in the new company.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/efe0f07a-784b-587f-9144-0c119ee1767a",
+    "web_url": "https://www.nytimes.com/2024/12/27/technology/openai-public-benefit-corporation.html",
+    "word_count": 578
+  },
+  {
+    "abstract": "This quiz shows genuine images that were edited with A.I. tools. Your job: Find what’s fake.",
+    "byline": {
+      "original": "By Stuart A. Thompson"
+    },
+    "document_type": "interactive",
+    "headline": {
+      "main": "Which Parts of These Images Are A.I.-Generated?",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://interactive/9adb62ef-05e8-53ad-861a-eaa3e3f5feae",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Photography",
+        "rank": 2
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/24/multimedia/2024-12-06-disinfo-ai-inserts-index/2024-12-06-disinfo-ai-inserts-index-articleLarge-v2.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/24/multimedia/2024-12-06-disinfo-ai-inserts-index/2024-12-06-disinfo-ai-inserts-index-thumbStandard-v2.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-27T10:02:20Z",
+    "section_name": "Technology",
+    "snippet": "This quiz shows genuine images that were edited with A.I. tools. Your job: Find what’s fake.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Interactive Feature",
+    "uri": "nyt://interactive/9adb62ef-05e8-53ad-861a-eaa3e3f5feae",
+    "web_url": "https://www.nytimes.com/interactive/2024/12/27/technology/artificial-intelligence-generative-fill-photoshop-openai.html",
+    "word_count": 0
+  },
+  {
+    "abstract": "As the technology is widely adopted, some once-struggling midsize cities in the Midwest, Mid-Atlantic and South may benefit, new research predicts.",
+    "byline": {
+      "original": "By Steve Lohr"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How A.I. Could Reshape the Economic Geography of America",
+      "kicker": "",
+      "print_headline": "A.I. Is Poised to Put Midsize Cities on the Map"
+    },
+    "_id": "nyt://article/7e67790d-a6cf-5839-9a55-16aba4bc086b",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Labor and Jobs",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Customer Relations",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Research",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Factories and Manufacturing",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Data Centers",
+        "rank": 8
+      },
+      {
+        "name": "Location",
+        "value": "Midwestern States (US)",
+        "rank": 9
+      },
+      {
+        "name": "Location",
+        "value": "Southern States (US)",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Economic Conditions and Trends",
+        "rank": 11
+      }
+    ],
+    "multimedia": {
+      "caption": "The Tennessee River passing through Chattanooga.",
+      "credit": "Whitten Sabbatini for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/30/multimedia/AI-MIGRATE-1-07-gtcv/AI-MIGRATE-1-07-gtcv-articleLarge.jpg",
+        "height": 480,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/30/multimedia/AI-MIGRATE-1-07-gtcv/AI-MIGRATE-1-07-gtcv-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-26T10:01:51Z",
+    "section_name": "Technology",
+    "snippet": "As the technology is widely adopted, some once-struggling midsize cities in the Midwest, Mid-Atlantic and South may benefit, new research predicts.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/7e67790d-a6cf-5839-9a55-16aba4bc086b",
+    "web_url": "https://www.nytimes.com/2024/12/26/technology/ai-economy-workers.html",
+    "word_count": 1029
+  },
+  {
+    "abstract": "Fear that culture will be made obsolete by artificial intelligence is not an overestimation of technology but a radical underestimation of humanity.",
+    "byline": {
+      "original": "By Christopher Beha"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "A.I. Isn’t Genius. We Are.",
+      "kicker": "Guest Essay",
+      "print_headline": "A.I. Isn’t Genius. We Are."
+    },
+    "_id": "nyt://article/e6fab23d-6d98-5489-9c36-4d0dfa42ac1f",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Books and Literature",
+        "rank": 2
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Gates, Bill",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Jobs, Steven P",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Zuckerberg, Mark E",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "Facebook Inc",
+        "rank": 7
+      },
+      {
+        "name": "Person",
+        "value": "Dawkins, Richard",
+        "rank": 8
+      },
+      {
+        "name": "Person",
+        "value": "Barthes, Roland",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/29/autossell/29-Beha/19-Beha-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/29/autossell/29-Beha/19-Beha-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "OpEd",
+    "print_page": "10",
+    "print_section": "SR",
+    "pub_date": "2024-12-26T10:00:56Z",
+    "section_name": "Opinion",
+    "snippet": "Fear that culture will be made obsolete by artificial intelligence is not an overestimation of technology but a radical underestimation of humanity.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Op-Ed",
+    "uri": "nyt://article/e6fab23d-6d98-5489-9c36-4d0dfa42ac1f",
+    "web_url": "https://www.nytimes.com/2024/12/26/opinion/ai-genius-art.html",
+    "word_count": 2336
+  },
+  {
+    "abstract": "The rural region is changing fast as electricians from around the country plug the tech industry’s new, giant data centers into its ample power supply.",
+    "byline": {
+      "original": "By Karen Weise and Jovelle Tamayo"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "A.I., the Electricians and the Boom Towns of Central Washington",
+      "kicker": "",
+      "print_headline": "Data Centers Are Fueling a New Gold Rush"
+    },
+    "_id": "nyt://article/e684598d-767d-56a7-9eab-dcb3c4529c3f",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Data Centers",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Labor and Jobs",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Electric Light and Power",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Organized Labor",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Hydroelectric Power",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "International Brotherhood of Electrical Workers",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "Microsoft Corp",
+        "rank": 8
+      },
+      {
+        "name": "Location",
+        "value": "Columbia River (Pacific Northwest)",
+        "rank": 9
+      },
+      {
+        "name": "Location",
+        "value": "Washington (State)",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 11
+      },
+      {
+        "name": "Subject",
+        "value": "audio-neutral-informative",
+        "rank": 12
+      }
+    ],
+    "multimedia": {
+      "caption": "A view of homes and farmland in Malaga, Wash., where Microsoft is developing a data center.",
+      "credit": "Jovelle Tamayo for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/11/26/multimedia/00DATA-BUILDERS-promo/00DATA-BUILDERS-01-zcpw-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/11/26/multimedia/00DATA-BUILDERS-promo/00DATA-BUILDERS-01-zcpw-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SundayBusiness",
+    "print_page": "1",
+    "print_section": "BU",
+    "pub_date": "2024-12-25T10:00:36Z",
+    "section_name": "Technology",
+    "snippet": "The rural region is changing fast as electricians from around the country plug the tech industry’s new, giant data centers into its ample power supply.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/e684598d-767d-56a7-9eab-dcb3c4529c3f",
+    "web_url": "https://www.nytimes.com/2024/12/25/technology/ai-data-centers-electricians.html",
+    "word_count": 3067
+  },
+  {
+    "abstract": "America must compete with China, but there’s also a complicated reality that both countries have to face.",
+    "byline": {
+      "original": "By Thomas L. Friedman"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "I Never Felt Like This in China Before",
+      "kicker": "Thomas L. Friedman",
+      "print_headline": "What I Learned Most From My Trip to China"
+    },
+    "_id": "nyt://article/2bbfd9a0-b962-5c59-b066-9b58e70a8269",
+    "keywords": [
+      {
+        "name": "Location",
+        "value": "China",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "United States International Relations",
+        "rank": 2
+      },
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Xi Jinping",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Global Warming",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Protectionism (Trade)",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "International Trade and World Market",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Carl De Keyzer/Magnum Photos",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/26/opinion/24friedman/24friedman-articleLarge.jpg",
+        "height": 491,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/26/opinion/24friedman/24friedman-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "OpEd",
+    "print_page": "18",
+    "print_section": "A",
+    "pub_date": "2024-12-24T20:00:07Z",
+    "section_name": "Opinion",
+    "snippet": "America must compete with China, but there’s also a complicated reality that both countries have to face.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Op-Ed",
+    "uri": "nyt://article/2bbfd9a0-b962-5c59-b066-9b58e70a8269",
+    "web_url": "https://www.nytimes.com/2024/12/24/opinion/us-china-relationship.html",
+    "word_count": 2059
+  },
+  {
+    "abstract": "“A lot of compute is needed,” Mr. Musk said in a post about the financing, in which BlackRock, Fidelity and Sequoia participated.",
+    "byline": {
+      "original": "By Kate Conger"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Elon Musk’s xAI Raises $6 Billion in New Funding",
+      "kicker": "",
+      "print_headline": "An A.I. Venture From Musk Raises Billions In New Funds"
+    },
+    "_id": "nyt://article/e43fcf5f-6d27-5e1b-9944-7f57f47cd806",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "X.ai Inc",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Venture Capital",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "BlackRock Inc",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "Fidelity Investments",
+        "rank": 8
+      },
+      {
+        "name": "Organization",
+        "value": "Sequoia Capital",
+        "rank": 9
+      },
+      {
+        "name": "Organization",
+        "value": "Andreessen Horowitz",
+        "rank": 10
+      }
+    ],
+    "multimedia": {
+      "caption": "Founded by Elon Musk, xAI raised $6 billion from investors.",
+      "credit": "Gonzalo Fuentes/Reuters",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/24/multimedia/24x-ai-1-vfcj/24x-ai-1-vfcj-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/24/multimedia/24x-ai-1-vfcj/24x-ai-1-vfcj-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "4",
+    "print_section": "B",
+    "pub_date": "2024-12-24T17:54:21Z",
+    "section_name": "Technology",
+    "snippet": "“A lot of compute is needed,” Mr. Musk said in a post about the financing, in which BlackRock, Fidelity and Sequoia participated.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/e43fcf5f-6d27-5e1b-9944-7f57f47cd806",
+    "web_url": "https://www.nytimes.com/2024/12/24/technology/elon-musk-xai-funding.html",
+    "word_count": 383
+  },
+  {
+    "abstract": "Hallucinations, a bane of popular A.I. programs, turn out to be a boon for venturesome scientists eager to push back the frontiers of human knowledge.",
+    "byline": {
+      "original": "By William J. Broad"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How Hallucinatory A.I. Helps Science Dream Up Big Breakthroughs",
+      "kicker": "",
+      "print_headline": "Harnessing A.I. Flights Of Fancy"
+    },
+    "_id": "nyt://article/8136d431-14cf-5c75-9e49-b9aeda1bddfd",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Creativity",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Science and Technology",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Research",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Proteins",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "DeepMind Technologies Ltd",
+        "rank": 6
+      },
+      {
+        "name": "Person",
+        "value": "Baker, David (1962- )",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "your-feed-science",
+        "rank": 8
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Ian C. Haydon/University of Washington Institute for Protein Design",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/23/science/23sci-AI-hallucinations-stillpromo/23sci-AI-hallucinations-stillpromo-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/23/science/23sci-AI-hallucinations-stillpromo/23sci-AI-hallucinations-stillpromo-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Science",
+    "print_page": "1",
+    "print_section": "D",
+    "pub_date": "2024-12-23T14:56:53Z",
+    "section_name": "Science",
+    "snippet": "Hallucinations, a bane of popular A.I. programs, turn out to be a boon for venturesome scientists eager to push back the frontiers of human knowledge.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/8136d431-14cf-5c75-9e49-b9aeda1bddfd",
+    "web_url": "https://www.nytimes.com/2024/12/23/science/ai-hallucinations-science.html",
+    "word_count": 1914
+  },
+  {
+    "abstract": "President-elect Donald Trump is tapping the technology sector for key roles, and executives from the venture capital firm Andreessen Horowitz are featuring heavily.",
+    "byline": {
+      "original": "By Andrew Ross Sorkin, Ravi Mattu, Bernhard Warner, Sarah Kessler, Michael J. de la Merced and Lauren Hirsch"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Silicon Valley Heads to Washington",
+      "kicker": "DealBook Newsletter",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/445db41c-5f33-5af3-934d-474be8d6d314",
+    "keywords": [
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Election of 2024",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Andreessen, Marc L",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Venture Capital",
+        "rank": 5
+      },
+      {
+        "name": "Location",
+        "value": "Silicon Valley (Calif)",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Appointments and Executive Changes",
+        "rank": 9
+      },
+      {
+        "name": "Person",
+        "value": "Hassabis, Demis",
+        "rank": 10
+      },
+      {
+        "name": "Person",
+        "value": "Levie, Aaron W",
+        "rank": 11
+      },
+      {
+        "name": "Person",
+        "value": "Michael, Emil",
+        "rank": 12
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 13
+      }
+    ],
+    "multimedia": {
+      "caption": "President-elect Donald Trump is tapping big names from Silicon Valley to round out his administration.",
+      "credit": "Anna Watts for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/23/multimedia/23db-trump-pointing-tfgq/23db-trump-pointing-tfgq-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/23/multimedia/23db-trump-pointing-tfgq/23db-trump-pointing-tfgq-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-23T13:25:36Z",
+    "section_name": "Business",
+    "snippet": "President-elect Donald Trump is tapping the technology sector for key roles, and executives from the venture capital firm Andreessen Horowitz are featuring heavily.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/445db41c-5f33-5af3-934d-474be8d6d314",
+    "web_url": "https://www.nytimes.com/2024/12/23/business/dealbook/silicon-valley-trump-administration.html",
+    "word_count": 1909
+  },
+  {
+    "abstract": "The search giant’s proposals included allowing flexibility for companies and consumers in choosing a search engine.",
+    "byline": {
+      "original": "By David McCabe"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Google Proposes Fix to Solve Search Monopoly",
+      "kicker": "",
+      "print_headline": "Google Suggests Ways It Can Address Monopoly on Search"
+    },
+    "_id": "nyt://article/a3c2cec1-de14-5af4-95e5-c738a42d737f",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Search Engines",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Antitrust Laws and Competition Issues",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Mergers, Acquisitions and Divestitures",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Decisions and Verdicts",
+        "rank": 7
+      },
+      {
+        "name": "Person",
+        "value": "Mehta, Amit P",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Chrome (Operating System)",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Chrome (Browser)",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Android (Operating System)",
+        "rank": 11
+      }
+    ],
+    "multimedia": {
+      "caption": "A Google executive said the company’s proposed remedies addressed a court’s findings “without putting Americans’ privacy and security at risk or harming America’s global technology leadership.”",
+      "credit": "Josh Edelson/Agence France-Presse — Getty Images",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/20/multimedia/20google-antitrust-hfo-hqpk/20google-antitrust-hfo-hqpk-articleLarge.jpg",
+        "height": 380,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/20/multimedia/20google-antitrust-hfo-hqpk/20google-antitrust-hfo-hqpk-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "2",
+    "print_section": "B",
+    "pub_date": "2024-12-21T03:28:23Z",
+    "section_name": "Technology",
+    "snippet": "The search giant’s proposals included allowing flexibility for companies and consumers in choosing a search engine.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/a3c2cec1-de14-5af4-95e5-c738a42d737f",
+    "web_url": "https://www.nytimes.com/2024/12/20/technology/google-antitrust-search-remedies.html",
+    "word_count": 945
+  },
+  {
+    "abstract": "The artificial intelligence start-up said the new system, OpenAI o3, outperformed leading A.I. technologies on tests that rate skills in math, science, coding and logic.",
+    "byline": {
+      "original": "By Cade Metz"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "OpenAI Unveils New A.I. That Can ‘Reason’ Through Math and Science Problems",
+      "kicker": "",
+      "print_headline": "OpenAI Unveils System With Ability to ‘Reason’"
+    },
+    "_id": "nyt://article/23c00b2d-f8a1-527e-95d1-ef13e7cec319",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Mathematics",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "ChatGPT",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Science and Technology",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 6
+      }
+    ],
+    "multimedia": {
+      "caption": "OpenAI, which is based in San Francisco, released a new A.I. system called OpenAI o3 on Friday. ",
+      "credit": "Jason Henry for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/20/multimedia/20openai-bplz/20openai-bplz-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/20/multimedia/20openai-bplz/20openai-bplz-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "3",
+    "print_section": "B",
+    "pub_date": "2024-12-20T20:03:01Z",
+    "section_name": "Technology",
+    "snippet": "The artificial intelligence start-up said the new system, OpenAI o3, outperformed leading A.I. technologies on tests that rate skills in math, science, coding and logic.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/23c00b2d-f8a1-527e-95d1-ef13e7cec319",
+    "web_url": "https://www.nytimes.com/2024/12/20/technology/openai-new-ai-math-science.html",
+    "word_count": 546
+  },
+  {
+    "abstract": "Listen to our interview with Sam Altman.",
+    "byline": {
+      "original": "By Andrew Ross Sorkin, Evan Roberts, Dan Powell, Kelly Pieklo, Zachary Mouton and Sarah Kessler"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Sam Altman on the Future of A.I. and Society",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/3f01d1f2-e05e-5ab7-9cdf-8b2c7b3645ff",
+    "keywords": [
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 3
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/11/29/podcasts/Deal-Book_Episodic_3X2_SamAltman/Deal-Book_Episodic_3X2_SamAltman-articleLarge-v2.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/11/29/podcasts/Deal-Book_Episodic_3X2_SamAltman/Deal-Book_Episodic_3X2_SamAltman-thumbStandard-v4.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-20T14:23:26Z",
+    "section_name": "Podcasts",
+    "snippet": "Listen to our interview with Sam Altman.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/3f01d1f2-e05e-5ab7-9cdf-8b2c7b3645ff",
+    "web_url": "https://www.nytimes.com/2024/12/20/podcasts/19-dealbook-sam-altman-artificial-intelligence.html",
+    "word_count": 175
+  },
+  {
+    "abstract": "The encyclopedia maker could have become a casualty of the Wikipedia era. But it has remade itself into a digital learning giant that is weighing going public.",
+    "byline": {
+      "original": "By Michael J. de la Merced"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Britannica Didn’t Just Survive. It’s an A.I. Company Now.",
+      "kicker": "",
+      "print_headline": "Why Britannica Won’t Be Put on a Shelf"
+    },
+    "_id": "nyt://article/f9747111-e353-5e3f-8981-fbd1079f3cda",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Encyclopedias",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "Britannica.com",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "Encyclopaedia Britannica Inc",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Merriam-Webster Inc",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "Safra Group",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Initial Public Offerings",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "Britannica Group’s focus on digital education tools infused with artificial intelligence has been good business, said the company’s chief executive, Jorge Cauz.",
+      "credit": "Vincent Tullo for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/29/multimedia/DB-BRITANNICA-portrait-cbwg/DB-BRITANNICA-portrait-cbwg-articleLarge.jpg",
+        "height": 750,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/29/multimedia/DB-BRITANNICA-portrait-cbwg/DB-BRITANNICA-portrait-cbwg-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SundayBusiness",
+    "print_page": "3",
+    "print_section": "BU",
+    "pub_date": "2024-12-20T12:30:06Z",
+    "section_name": "Business",
+    "snippet": "The encyclopedia maker could have become a casualty of the Wikipedia era. But it has remade itself into a digital learning giant that is weighing going public.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/f9747111-e353-5e3f-8981-fbd1079f3cda",
+    "web_url": "https://www.nytimes.com/2024/12/20/business/dealbook/britannica-artificial-intelligence.html",
+    "word_count": 844
+  },
+  {
+    "abstract": "A bill passed by the New York State Legislature to regulate the state’s use of artificial intelligence is among more than 100 that await Gov. Kathy Hochul’s decision.",
+    "byline": {
+      "original": "By Benjamin Oreskes"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Hochul Weighs Legislation Limiting A.I. and More Than 100 Other Bills",
+      "kicker": "",
+      "print_headline": "More Than 100 Bills Await Decision by Hochul"
+    },
+    "_id": "nyt://article/10a7ed9b-24cc-53a4-877f-68e046fe9021",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Law and Legislation",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Vetoes (US)",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Lobbying and Lobbyists",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Compensation for Damages (Law)",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Hochul, Kathleen C",
+        "rank": 6
+      },
+      {
+        "name": "Location",
+        "value": "New York State",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "Among the bills awaiting Gov. Kathy Hochul’s decision is an attempt to expand the scope of a wrongful-death lawsuit to allow for emotional damages. She has vetoed a similar bill twice.",
+      "credit": "Erika P. Rodriguez for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/11/30/multimedia/30hochul-environment-print-02/30hochul-environment-print-02-pqfm-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/11/30/multimedia/30hochul-environment-print-02/30hochul-environment-print-02-pqfm-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Metro",
+    "print_page": "19",
+    "print_section": "A",
+    "pub_date": "2024-12-20T08:00:09Z",
+    "section_name": "New York",
+    "snippet": "A bill passed by the New York State Legislature to regulate the state’s use of artificial intelligence is among more than 100 that await Gov. Kathy Hochul’s decision.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/10a7ed9b-24cc-53a4-877f-68e046fe9021",
+    "web_url": "https://www.nytimes.com/2024/12/20/nyregion/hochul-ai-bills-ny.html",
+    "word_count": 1221
+  },
+  {
+    "abstract": "At the DealBook Summit, ten experts in artificial intelligence discussed the greatest opportunities and risks posed by the technology.",
+    "byline": {
+      "original": "By Sarah Kessler"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Artificial Intelligence in 2030",
+      "kicker": "DealBook Newsletter",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/0cde9eda-a152-5dc9-8651-dd5137aea9cd",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Person",
+        "value": "Kuyda, Eugenia",
+        "rank": 2
+      },
+      {
+        "name": "Person",
+        "value": "Wu, Timothy",
+        "rank": 3
+      }
+    ],
+    "multimedia": {
+      "caption": "The task force session “The A.I. Revolution” at the DealBook Summit.",
+      "credit": "Stephanie Mei-Ling for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/19/business/19DB-AI/19DB-AI-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/19/business/19DB-AI/19DB-AI-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-19T21:42:03Z",
+    "section_name": "Business",
+    "snippet": "At the DealBook Summit, ten experts in artificial intelligence discussed the greatest opportunities and risks posed by the technology.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/0cde9eda-a152-5dc9-8651-dd5137aea9cd",
+    "web_url": "https://www.nytimes.com/2024/12/19/business/dealbook/artificial-intelligence-in-2030.html",
+    "word_count": 1390
+  },
+  {
+    "abstract": "The chipmaker expects more than $10 billion in foreign sales this year, but the Biden administration is advancing rules that could curb that growth.",
+    "byline": {
+      "original": "By Tripp Mickle and Paul Mozur"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Nvidia’s Booming A.I. Business Collides With U.S.-Chinese Tensions",
+      "kicker": "",
+      "print_headline": "Nvidia’s Boom Collides  With U.S.-China Unease"
+    },
+    "_id": "nyt://article/124754bd-bfcb-52da-98b7-39cc84ebffb9",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "NVIDIA Corporation",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computer Chips",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Regulation and Deregulation of Industry",
+        "rank": 4
+      },
+      {
+        "name": "Location",
+        "value": "China",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "International Trade and World Market",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "United States International Relations",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Supercomputers",
+        "rank": 9
+      },
+      {
+        "name": "Organization",
+        "value": "Commerce Department",
+        "rank": 10
+      },
+      {
+        "name": "Person",
+        "value": "Huang, Jen-Hsun",
+        "rank": 11
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Brandon Celi",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/19/business/00nvidia-countries/00nvidia-countries-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/19/business/00nvidia-countries/00nvidia-countries-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-19T16:25:18Z",
+    "section_name": "Technology",
+    "snippet": "The chipmaker expects more than $10 billion in foreign sales this year, but the Biden administration is advancing rules that could curb that growth.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/124754bd-bfcb-52da-98b7-39cc84ebffb9",
+    "web_url": "https://www.nytimes.com/2024/12/19/technology/nvidia-chip-sales-us-china.html",
+    "word_count": 1512
+  },
+  {
+    "abstract": "Companies like OpenAI and Google are running out of the data used to train artificial intelligence systems. Can new methods continue years of rapid progress?",
+    "byline": {
+      "original": "By Cade Metz and Tripp Mickle"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Is the Tech Industry Already on the Cusp of an A.I. Slowdown?",
+      "kicker": "",
+      "print_headline": "Is the Tech Industry Nearing An A.I. Slowdown Already?"
+    },
+    "_id": "nyt://article/46a49862-56f7-5b61-8f21-fd0590876af4",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Computer Chips",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "Anthropic AI LLC",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "NVIDIA Corporation",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 7
+      },
+      {
+        "name": "Person",
+        "value": "Hassabis, Demis",
+        "rank": 8
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Brendan Totten",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/26/business/25ai-slowdown-b1/00ai-slowdown-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/26/business/25ai-slowdown-b1/00ai-slowdown-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-19T16:25:13Z",
+    "section_name": "Technology",
+    "snippet": "Companies like OpenAI and Google are running out of the data used to train artificial intelligence systems. Can new methods continue years of rapid progress?",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/46a49862-56f7-5b61-8f21-fd0590876af4",
+    "web_url": "https://www.nytimes.com/2024/12/19/technology/artificial-intelligence-data-openai-google.html",
+    "word_count": 1131
+  },
+  {
+    "abstract": "Redesigned interfaces, new features and artificial intelligence are meant to enhance the experience, even if the changes can be confusing at first.",
+    "byline": {
+      "original": "By J. D. Biersdorfer"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How to Find Your Way Around That Updated Photos App",
+      "kicker": "Tech Tip",
+      "print_headline": "How to Find Your Photos After Updates  For the Apps"
+    },
+    "_id": "nyt://article/e5846a3f-1e50-5d08-b726-7ec32eb0b84f",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Photography",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "iPhone",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Android (Operating System)",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Mobile Applications",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Cameras",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Smartphones",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Tablet Computers",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Content Type: Service",
+        "rank": 10
+      },
+      {
+        "name": "Organization",
+        "value": "Apple Inc",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 12
+      }
+    ],
+    "multimedia": {
+      "caption": "Apple’s Photos app, revamped for the recent iOS 18, puts the library, album collections and other menus all on one screen.",
+      "credit": "Apple",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/18/technology/personaltech/18TECHTIP-TOP/18TECHTIP-TOP-articleLarge.jpg",
+        "height": 429,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/18/technology/personaltech/18TECHTIP-TOP/18TECHTIP-TOP-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "4",
+    "print_section": "B",
+    "pub_date": "2024-12-18T14:00:14Z",
+    "section_name": "Technology",
+    "snippet": "Redesigned interfaces, new features and artificial intelligence are meant to enhance the experience, even if the changes can be confusing at first.",
+    "source": "The New York Times",
+    "subsection_name": "Personal Tech",
+    "type_of_material": "News",
+    "uri": "nyt://article/e5846a3f-1e50-5d08-b726-7ec32eb0b84f",
+    "web_url": "https://www.nytimes.com/2024/12/18/technology/personaltech/apple-google-photo-apps-updates-changes.html",
+    "word_count": 805
+  },
+  {
+    "abstract": "The artificial intelligence start-up’s funding shows investors remain enthusiastic about the A.I. boom.",
+    "byline": {
+      "original": "By Erin Griffith"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Databricks Is Raising $10 Billion, in One of the Largest Venture Capital Deals",
+      "kicker": "",
+      "print_headline": "A.I. Start-Up’s Funding Haul Shows Investors Remain Enthusiastic"
+    },
+    "_id": "nyt://article/6ba6be50-415b-57a4-bcd6-1b6b49a4e028",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "Databricks Inc",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Thrive Capital",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Venture Capital",
+        "rank": 6
+      }
+    ],
+    "multimedia": {
+      "caption": "Ali Ghodsi, a founder and the chief executive of Databricks, which raised $10 billion in a new funding round that would value the company at $62 billion. ",
+      "credit": "David Paul Morris/Bloomberg",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/17/business/AI-FUNDS-1/AI-FUNDING-1-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/17/business/AI-FUNDS-1/AI-FUNDING-1-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "4",
+    "print_section": "B",
+    "pub_date": "2024-12-17T21:15:13Z",
+    "section_name": "Technology",
+    "snippet": "The artificial intelligence start-up’s funding shows investors remain enthusiastic about the A.I. boom.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/6ba6be50-415b-57a4-bcd6-1b6b49a4e028",
+    "web_url": "https://www.nytimes.com/2024/12/17/technology/databricks-funding-venture-capital-deals.html",
+    "word_count": 606
+  },
+  {
+    "abstract": "Building a chatbot like ChatGPT requires billions upon billions of dollars. That’s the driving force behind OpenAI’s plans to change how it’s managed.",
+    "byline": {
+      "original": "By Cade Metz"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Why Does OpenAI Need So Much Money?",
+      "kicker": "",
+      "print_headline": "Why Does OpenAI Need So Much Money?"
+    },
+    "_id": "nyt://article/9aeca01d-e598-59b6-b2da-f939f4e79b4b",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "ChatGPT",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Data Centers",
+        "rank": 5
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Changyu Zou",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/21/business/00ai-cost/00ai-cost-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/21/business/00ai-cost/00ai-cost-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-17T16:30:42Z",
+    "section_name": "Technology",
+    "snippet": "Building a chatbot like ChatGPT requires billions upon billions of dollars. That’s the driving force behind OpenAI’s plans to change how it’s managed.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/9aeca01d-e598-59b6-b2da-f939f4e79b4b",
+    "web_url": "https://www.nytimes.com/2024/12/17/technology/openai-chatgpt-funding.html",
+    "word_count": 758
+  },
+  {
+    "abstract": "As the maker of ChatGPT battles Google and Meta for A.I. supremacy, it’s also fighting to end control by a nonprofit board.",
+    "byline": {
+      "original": "By David A. Fahrenthold, Cade Metz and Mike Isaac"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How OpenAI Hopes to Sever Its Nonprofit Roots",
+      "kicker": "",
+      "print_headline": "OpenAI Is Trying To Redefine Its Identity"
+    },
+    "_id": "nyt://article/0518d725-4fb7-5d57-bb4b-307a931bf2df",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "ChatGPT",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Nonprofit Organizations",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Boards of Directors",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Corporate Social Responsibility",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "Microsoft Corp",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 8
+      },
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Edmon de Haro",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/business/00ai-forprofit/00ai-forprofit-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/business/00ai-forprofit/00ai-forprofit-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-17T16:30:25Z",
+    "section_name": "Technology",
+    "snippet": "As the maker of ChatGPT battles Google and Meta for A.I. supremacy, it’s also fighting to end control by a nonprofit board.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/0518d725-4fb7-5d57-bb4b-307a931bf2df",
+    "web_url": "https://www.nytimes.com/2024/12/17/technology/openai-nonprofit-control.html",
+    "word_count": 1480
+  },
+  {
+    "abstract": "Powerful Americans have lost the will to resist Trump.",
+    "byline": {
+      "original": "By Michelle Goldberg"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "The Great Capitulation",
+      "kicker": "Michelle Goldberg",
+      "print_headline": "The Great Capitulation"
+    },
+    "_id": "nyt://article/9b364956-fd52-5b4c-9cba-e17755f17653",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Transition (US)",
+        "rank": 2
+      },
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "News and News Media",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "ABC News",
+        "rank": 6
+      },
+      {
+        "name": "Person",
+        "value": "Stephanopoulos, George",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "Apple Inc",
+        "rank": 8
+      },
+      {
+        "name": "Person",
+        "value": "Cook, Timothy D",
+        "rank": 9
+      },
+      {
+        "name": "Organization",
+        "value": "Amazon.com Inc",
+        "rank": 10
+      },
+      {
+        "name": "Person",
+        "value": "Bezos, Jeffrey P",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 12
+      },
+      {
+        "name": "Person",
+        "value": "Brin, Sergey",
+        "rank": 13
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 14
+      },
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 15
+      },
+      {
+        "name": "Organization",
+        "value": "Meta Platforms Inc",
+        "rank": 16
+      },
+      {
+        "name": "Person",
+        "value": "Zuckerberg, Mark E",
+        "rank": 17
+      },
+      {
+        "name": "Organization",
+        "value": "Salesforce.com Inc",
+        "rank": 18
+      },
+      {
+        "name": "Person",
+        "value": "Benioff, Marc",
+        "rank": 19
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Doug Mills/The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/18/multimedia/16goldberg-vwft/16goldberg-vwft-articleLarge-v3.jpg",
+        "height": 480,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/18/multimedia/16goldberg-vwft/16goldberg-vwft-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "OpEd",
+    "print_page": "21",
+    "print_section": "A",
+    "pub_date": "2024-12-17T00:00:05Z",
+    "section_name": "Opinion",
+    "snippet": "Powerful Americans have lost the will to resist Trump.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Op-Ed",
+    "uri": "nyt://article/9b364956-fd52-5b4c-9cba-e17755f17653",
+    "web_url": "https://www.nytimes.com/2024/12/16/opinion/trump-tech-leaders-support.html",
+    "word_count": 972
+  },
+  {
+    "abstract": "The technology company plans to invest $100 billion in U.S. projects, echoing the multibillion-dollar pledge it made after Donald J. Trump’s first election victory in 2016.",
+    "byline": {
+      "original": "By Maureen Farrell and Michael J. de la Merced"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Japan’s SoftBank Makes Big Investment Pledge Ahead of Trump’s Inauguration. Again.",
+      "kicker": "",
+      "print_headline": "SoftBank Pledges Big Investment On Heels of Trump Victory. Again."
+    },
+    "_id": "nyt://article/cb934cd8-2152-5671-9ce8-b350afa7c16c",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Labor and Jobs",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "SOFTBANK Corporation",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Son, Masayoshi",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Transition (US)",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Election of 2024",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Foreign Investments",
+        "rank": 11
+      }
+    ],
+    "multimedia": {
+      "caption": "Mr. Son of SoftBank appeared at a news conference with President-elect Donald J. Trump on Monday.",
+      "credit": "Maddie McGarvey for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/16/multimedia/16trump-news-softbank-jmtp/16trump-news-softbank-jmtp-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/16/multimedia/16trump-news-softbank-jmtp/16trump-news-softbank-jmtp-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "5",
+    "print_section": "B",
+    "pub_date": "2024-12-16T20:03:39Z",
+    "section_name": "U.S.",
+    "snippet": "The technology company plans to invest $100 billion in U.S. projects, echoing the multibillion-dollar pledge it made after Donald J. Trump’s first election victory in 2016.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/cb934cd8-2152-5671-9ce8-b350afa7c16c",
+    "web_url": "https://www.nytimes.com/2024/12/16/us/trump-softbank-investment.html",
+    "word_count": 672
+  },
+  {
+    "abstract": "It may employ a kind of reasoning humans use all the time — but you’ve probably never heard of it.",
+    "byline": {
+      "original": "By Peter Coy"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How Does A.I. Think? Here’s One Theory.",
+      "kicker": "Peter Coy",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/517ae16c-03c0-5e65-b788-21708294f1f6",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 3
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Illustration by The New York Times; source images by Yevgen Romanenko and Matt Wimsatt/Getty Images",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/16/opinion/16coy-newsletter-image/16coy-newsletter-image-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/16/opinion/16coy-newsletter-image/16coy-newsletter-image-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "OpEd",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-16T20:00:01Z",
+    "section_name": "Opinion",
+    "snippet": "It may employ a kind of reasoning humans use all the time — but you’ve probably never heard of it.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "Op-Ed",
+    "uri": "nyt://article/517ae16c-03c0-5e65-b788-21708294f1f6",
+    "web_url": "https://www.nytimes.com/2024/12/16/opinion/artificial-intelligence-reasoning-abductive.html",
+    "word_count": 1220
+  },
+  {
+    "abstract": "It’s already powering remarkable visual innovations, like in the new movie “Here.” But boosters think that’s just the beginning.",
+    "byline": {
+      "original": "By Devin Gordon, Eric Jason Martin, Jack D’Isidoro, Krish Seenivasan, Emma Kehlbeck, John Woo, Aaron Esposito, Catherine Anderson and Brian St Pierre"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "The Sunday Read: ‘What if A.I. Is Actually Good for Hollywood?’",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/23e8f88f-7cea-5a23-b84b-dd3ae9944754",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Actors and Actresses",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Movies",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Hanks, Tom",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Zemeckis, Robert",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Wright, Robin",
+        "rank": 6
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Photo illustration by Pablo Delcan",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/11/10/magazine/15daily-sundayread-hollywood-image/10mag-hollywood-articleLarge.jpg",
+        "height": 402,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/11/10/magazine/15daily-sundayread-hollywood-image/10mag-hollywood-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Podcasts",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-15T11:00:12Z",
+    "section_name": "Podcasts",
+    "snippet": "It’s already powering remarkable visual innovations, like in the new movie “Here.” But boosters think that’s just the beginning.",
+    "source": "The New York Times",
+    "subsection_name": "The Daily",
+    "type_of_material": "News",
+    "uri": "nyt://article/23e8f88f-7cea-5a23-b84b-dd3ae9944754",
+    "web_url": "https://www.nytimes.com/2024/12/15/podcasts/the-daily/ai-hollywood-movies-cgi.html",
+    "word_count": 284
+  },
+  {
+    "abstract": "The OpenAI C.E.O. spoke with Andrew Ross Sorkin at the DealBook Summit.",
+    "byline": {
+      "original": "By Andrew Ross Sorkin and Sarah Kessler"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Sam Altman on Microsoft, Trump and Musk",
+      "kicker": "DealBook Newsletter",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/33adad5d-c8c4-5e0a-b1ba-d056177cd40a",
+    "keywords": [
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "ChatGPT",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "Microsoft Corp",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Copyrights and Copyright Violations",
+        "rank": 8
+      }
+    ],
+    "multimedia": {
+      "caption": "Sam Altman, right, the C.E.O. of OpenAI, speaking with Andrew Ross Sorkin at the DealBook Summit.",
+      "credit": "Jeenah Moon for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/14/business/14DB-Altman/14DB-Altman-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/14/business/14DB-Altman/14DB-Altman-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-14T13:00:02Z",
+    "section_name": "Business",
+    "snippet": "The OpenAI C.E.O. spoke with Andrew Ross Sorkin at the DealBook Summit.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/33adad5d-c8c4-5e0a-b1ba-d056177cd40a",
+    "web_url": "https://www.nytimes.com/2024/12/14/business/dealbook/sam-altman-dealbook.html",
+    "word_count": 1481
+  },
+  {
+    "abstract": "It was a week of frenzied activity, as Silicon Valley billionaires and their companies brandished checks and compliments for the President-elect.",
+    "byline": {
+      "original": "By Theodore Schleifer and David Yaffe-Bellany"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "In Display of Fealty, Tech Industry Curries Favor With Trump",
+      "kicker": "",
+      "print_headline": "Tech Titans Recognize Trump Reality, and Rush to Curry Favor"
+    },
+    "_id": "nyt://article/83a167a6-93e4-593a-8540-e0483b264bd9",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Inaugurations",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Virtual Currency",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Presidential Election of 2024",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "High Net Worth Individuals",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Presidents and Presidency (US)",
+        "rank": 8
+      },
+      {
+        "name": "Organization",
+        "value": "Amazon.com Inc",
+        "rank": 9
+      },
+      {
+        "name": "Organization",
+        "value": "Meta Platforms Inc",
+        "rank": 10
+      },
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 12
+      },
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 13
+      },
+      {
+        "name": "Person",
+        "value": "Andreessen, Marc L",
+        "rank": 14
+      },
+      {
+        "name": "Person",
+        "value": "Benioff, Marc",
+        "rank": 15
+      },
+      {
+        "name": "Person",
+        "value": "Bezos, Jeffrey P",
+        "rank": 16
+      },
+      {
+        "name": "Person",
+        "value": "Brin, Sergey",
+        "rank": 17
+      },
+      {
+        "name": "Person",
+        "value": "Cook, Timothy D",
+        "rank": 18
+      },
+      {
+        "name": "Person",
+        "value": "Pichai, Sundar",
+        "rank": 19
+      },
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 20
+      },
+      {
+        "name": "Person",
+        "value": "Thiel, Peter A",
+        "rank": 21
+      }
+    ],
+    "multimedia": {
+      "caption": "Sundar Pichai, Google’s chief executive, and Sergey Brin, a Google founder, dined with President-elect Donald J. Trump at Mar-a-Lago on Thursday.",
+      "credit": "Jamie Kelter Davis for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/Trump-TECH-phqf/Trump-TECH-phqf-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/Trump-TECH-phqf/Trump-TECH-phqf-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-14T10:02:57Z",
+    "section_name": "Technology",
+    "snippet": "It was a week of frenzied activity, as Silicon Valley billionaires and their companies brandished checks and compliments for the President-elect.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/83a167a6-93e4-593a-8540-e0483b264bd9",
+    "web_url": "https://www.nytimes.com/2024/12/14/technology/trump-tech-amazon-meta-openai.html",
+    "word_count": 1208
+  },
+  {
+    "abstract": "The artificial intelligence start-up argues that Mr. Musk is trying to hamstring its business as he builds a rival company.",
+    "byline": {
+      "original": "By Cade Metz and Ryan Mac"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "OpenAI Fires Back at Elon Musk’s Lawsuit",
+      "kicker": "",
+      "print_headline": "OpenAI Blasts Musk’s Suit, Citing Competitive Motives"
+    },
+    "_id": "nyt://article/8ab31908-8620-5eb5-b177-4225e3c6f8b1",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 1
+      },
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "X.ai Inc",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Suits and Litigation (Civil)",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Nonprofit Organizations",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "Earlier this month, OpenAI’s Sam Altman said he was “tremendously sad” about his feud with Elon Musk.",
+      "credit": "Jeenah Moon for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/13openai-musk-ljtb/13openai-musk-ljtb-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/13openai-musk-ljtb/13openai-musk-ljtb-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "3",
+    "print_section": "B",
+    "pub_date": "2024-12-13T23:07:28Z",
+    "section_name": "Technology",
+    "snippet": "The artificial intelligence start-up argues that Mr. Musk is trying to hamstring its business as he builds a rival company.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/8ab31908-8620-5eb5-b177-4225e3c6f8b1",
+    "web_url": "https://www.nytimes.com/2024/12/13/technology/openai-elon-musk-lawsuit.html",
+    "word_count": 856
+  },
+  {
+    "abstract": "Mr. Altman and OpenAI have recently hired key executives who previously worked for the Clinton, Obama and Biden administrations.",
+    "byline": {
+      "original": "By Cade Metz"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "OpenAI’s Sam Altman to Donate $1 Million to Trump’s Inaugural Fund",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/b6691d0d-9d1a-5c06-8a0b-06ebde480a08",
+    "keywords": [
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 1
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Inaugurations",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Meta Platforms Inc",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "Amazon.com Inc",
+        "rank": 6
+      },
+      {
+        "name": "Person",
+        "value": "Bezos, Jeffrey P",
+        "rank": 7
+      },
+      {
+        "name": "Person",
+        "value": "Trump, Donald J",
+        "rank": 8
+      },
+      {
+        "name": "Person",
+        "value": "Zuckerberg, Mark E",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 10
+      }
+    ],
+    "multimedia": {
+      "caption": "Sam Altman, chief executive of OpenAI.",
+      "credit": "Jeenah Moon for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/13altman-trump-lhmf/13altman-trump-lhmf-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/multimedia/13altman-trump-lhmf/13altman-trump-lhmf-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-13T16:55:22Z",
+    "section_name": "Technology",
+    "snippet": "Mr. Altman and OpenAI have recently hired key executives who previously worked for the Clinton, Obama and Biden administrations.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/b6691d0d-9d1a-5c06-8a0b-06ebde480a08",
+    "web_url": "https://www.nytimes.com/2024/12/13/technology/openai-sam-altman-trump-inauguration.html",
+    "word_count": 288
+  },
+  {
+    "abstract": "A.I. insiders are falling for Claude, a chatbot from Anthropic. Is it a passing fad, or a preview of artificial relationships to come?",
+    "byline": {
+      "original": "By Kevin Roose"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How Claude Became Tech Insiders’ Chatbot of Choice",
+      "kicker": "The Shift",
+      "print_headline": "A.I. Elite Is Falling for Claude. Will the Chatbot Crush Last?"
+    },
+    "_id": "nyt://article/5d99abce-3a00-50c9-bab4-f46cf1183198",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "Anthropic AI LLC",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Research",
+        "rank": 4
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Andrea Chronopoulos",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/business/00roose-claude-still/00roose-claude-still-articleLarge.jpg",
+        "height": 600,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/business/00roose-claude-still/00roose-claude-still-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-13T15:27:32Z",
+    "section_name": "Technology",
+    "snippet": "A.I. insiders are falling for Claude, a chatbot from Anthropic. Is it a passing fad, or a preview of artificial relationships to come?",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/5d99abce-3a00-50c9-bab4-f46cf1183198",
+    "web_url": "https://www.nytimes.com/2024/12/13/technology/claude-ai-anthropic.html",
+    "word_count": 1279
+  },
+  {
+    "abstract": "“The president was given a very clear and easy opportunity to say, ‘Yes, I am going to save TikTok,’ and he absolutely did not say that.”",
+    "byline": {
+      "original": "By Kevin Roose, Casey Newton, Whitney Jones, Rachel Cohn, Jen Poyant, Alyssa Moxley, Dan Powell, Elisheba Ittoop, Marion Lozano and Sophia Lanman"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "TikTok’s Last Stand, Google’s Quantum Breakthrough and the Cult of Claude",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/8f003d56-954b-594f-9357-bc6ca9faac22",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Science and Technology",
+        "rank": 1
+      },
+      {
+        "name": "Organization",
+        "value": "TikTok (ByteDance)",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Quantum Computing",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "Anthropic AI LLC",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 5
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Photo Illustration by The New York Times; Photo: Dado Ruvic/Reuters",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/13/podcasts/13hardfork-tiktok/13hardfork-tiktok-articleLarge.png",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/13/podcasts/13hardfork-tiktok/13hardfork-tiktok-thumbStandard.png",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Podcasts",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-13T12:00:05Z",
+    "section_name": "Podcasts",
+    "snippet": "“The president was given a very clear and easy opportunity to say, ‘Yes, I am going to save TikTok,’ and he absolutely did not say that.”",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/8f003d56-954b-594f-9357-bc6ca9faac22",
+    "web_url": "https://www.nytimes.com/2024/12/13/podcasts/hardfork-tiktok-quantum-claude.html",
+    "word_count": 187
+  },
+  {
+    "abstract": "After mass layoffs and a pivot to A.I., the tech industry has been scaling back on the splashy and quirky benefits it had become known for.",
+    "byline": {
+      "original": "By Nico Grant"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "What Is (or Was) ‘Perks Culture’?",
+      "kicker": "",
+      "print_headline": "‘Perks Culture’"
+    },
+    "_id": "nyt://article/aa3c8726-e1e3-5659-bc1d-60f2596107fe",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Layoffs and Job Reductions",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Workplace Environment",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Employee Fringe Benefits",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Amazon.com Inc",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "Meta Platforms Inc",
+        "rank": 6
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Cristina Spanò",
+      "default": {
+        "url": "https://static01.nyt.com/images/2025/01/19/business/15shoptalk-perks-culture-illo/15shoptalk-perks-culture-illo-articleLarge.jpg",
+        "height": 603,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2025/01/19/business/15shoptalk-perks-culture-illo/15shoptalk-perks-culture-illo-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SundayBusiness",
+    "print_page": "3",
+    "print_section": "BU",
+    "pub_date": "2024-12-13T10:02:29Z",
+    "section_name": "Technology",
+    "snippet": "After mass layoffs and a pivot to A.I., the tech industry has been scaling back on the splashy and quirky benefits it had become known for.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/aa3c8726-e1e3-5659-bc1d-60f2596107fe",
+    "web_url": "https://www.nytimes.com/2024/12/13/technology/tech-perks-culture.html",
+    "word_count": 538
+  },
+  {
+    "abstract": "The opposing paths taken by two powerful firms — Benchmark and Andreessen Horowitz — embody a profound debate about the future of an industry that funds and fosters American innovation.",
+    "byline": {
+      "original": "By Erin Griffith"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "What Is Venture Capital Now Anyway?",
+      "kicker": "",
+      "print_headline": "Minnows and Whales Vie for Venture Deals"
+    },
+    "_id": "nyt://article/b3f3c387-7e70-52ac-b754-4b8da53697b9",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Venture Capital",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Entrepreneurship",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Start-ups",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Software",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Innovation",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Finances",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "Andreessen Horowitz",
+        "rank": 8
+      },
+      {
+        "name": "Organization",
+        "value": "Benchmark Capital",
+        "rank": 9
+      },
+      {
+        "name": "Organization",
+        "value": "Clubhouse (Mobile App)",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "GitHub Inc",
+        "rank": 12
+      },
+      {
+        "name": "Person",
+        "value": "Andreessen, Marc L",
+        "rank": 13
+      },
+      {
+        "name": "Person",
+        "value": "Horowitz, Ben",
+        "rank": 14
+      },
+      {
+        "name": "Organization",
+        "value": "Thrive Capital",
+        "rank": 15
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Jon Reinfurt",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/15/business/00vc-funds-illo/00vc-funds-illo-articleLarge.jpg",
+        "height": 767,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/15/business/00vc-funds-illo/00vc-funds-illo-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SundayBusiness",
+    "print_page": "8",
+    "print_section": "BU",
+    "pub_date": "2024-12-13T10:00:30Z",
+    "section_name": "Technology",
+    "snippet": "The opposing paths taken by two powerful firms — Benchmark and Andreessen Horowitz — embody a profound debate about the future of an industry that funds and fosters American innovation.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/b3f3c387-7e70-52ac-b754-4b8da53697b9",
+    "web_url": "https://www.nytimes.com/2024/12/13/technology/andreessen-horowitz-benchmark-venture-capital.html",
+    "word_count": 2701
+  },
+  {
+    "abstract": "An annual gathering of scientists this week offered a glimpse into the latest efforts to answer some of the most intriguing questions about our warming planet.",
+    "byline": {
+      "original": "By Raymond Zhong"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Three Questions From Cutting-Edge Climate Science",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/4b8f53fe-5b78-54c9-974e-fc99792336d3",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Solar Energy",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Global Warming",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Research",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Alternative and Renewable Energy",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "American Geophysical Union",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 6
+      }
+    ],
+    "multimedia": {
+      "caption": "Sunrise in Sydney during the Australian summer. Scientists at the conference were grappling with troubling data that showed Earth absorbed extra energy from the sun because fewer clouds reflected it back to space.",
+      "credit": "Brook Mitchell/Getty Images",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12cli-newsletter-AGU-qwvf/12cli-newsletter-AGU-qwvf-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12cli-newsletter-AGU-qwvf/12cli-newsletter-AGU-qwvf-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Climate",
+    "print_page": "3",
+    "print_section": "A",
+    "pub_date": "2024-12-12T19:55:21Z",
+    "section_name": "Climate",
+    "snippet": "An annual gathering of scientists this week offered a glimpse into the latest efforts to answer some of the most intriguing questions about our warming planet.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/4b8f53fe-5b78-54c9-974e-fc99792336d3",
+    "web_url": "https://www.nytimes.com/2024/12/12/climate/three-questions-from-cutting-edge-climate-science.html",
+    "word_count": 1257
+  },
+  {
+    "abstract": "At this year’s DealBook Summit, there was a sense that trust was becoming harder to come by and that the rules for how people judge the truth had shifted.",
+    "byline": {
+      "original": "By Andrew Ross Sorkin"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Building Trust in an Age of Distrust",
+      "kicker": "News Analysis",
+      "print_headline": "Building Trust in an Age of Distrust"
+    },
+    "_id": "nyt://article/48202947-7136-5fb7-aecc-68f6657f0621",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Executives and Management (Theory)",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Person",
+        "value": "Altman, Samuel H",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Bezos, Jeffrey P",
+        "rank": 4
+      },
+      {
+        "name": "Person",
+        "value": "Clinton, Bill",
+        "rank": 5
+      },
+      {
+        "name": "Person",
+        "value": "Pichai, Sundar",
+        "rank": 6
+      },
+      {
+        "name": "Person",
+        "value": "Powell, Jerome H",
+        "rank": 7
+      },
+      {
+        "name": "Organization",
+        "value": "Federal Reserve System",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Photo illustration by KLAWE RZECZY; Photographs by Amir Hamja (Bezos), Calla Kessler (Griffin) and Pete Marovich (Powell) for The New York Times; Getty Images; Associated Press (Clinton, Pichai); and EPA (Cooper, Williams)",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12sp-dealbook-cover/12sp-dealbook-illos-06-articleLarge.jpg",
+        "height": 968,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12sp-dealbook-cover/12sp-dealbook-cover-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "2",
+    "print_section": "F",
+    "pub_date": "2024-12-11T19:41:33Z",
+    "section_name": "Business",
+    "snippet": "At this year’s DealBook Summit, there was a sense that trust was becoming harder to come by and that the rules for how people judge the truth had shifted.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/48202947-7136-5fb7-aecc-68f6657f0621",
+    "web_url": "https://www.nytimes.com/2024/12/11/business/dealbook/summit-elected-officials-leaders.html",
+    "word_count": 1205
+  },
+  {
+    "abstract": "Industry leaders attending the conference were asked about artificial intelligence, the economy, international relations and more.",
+    "byline": {
+      "original": "By Julie Zann"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "From the DealBook Summit: Influential People Share Their Insights",
+      "kicker": "",
+      "print_headline": "Influential People Share Their Insights"
+    },
+    "_id": "nyt://article/7f6e12d1-cd99-5835-865f-e9f4b7e2fd71",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Labor and Jobs",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "United States Economy",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Income Inequality",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Entrepreneurship",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "International Relations",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Global Warming",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Small Business",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Regulation and Deregulation of Industry",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "Hurricane Helene (2024)",
+        "rank": 11
+      },
+      {
+        "name": "Subject",
+        "value": "Shopping and Retail",
+        "rank": 12
+      },
+      {
+        "name": "Subject",
+        "value": "Russian Invasion of Ukraine (2022)",
+        "rank": 13
+      },
+      {
+        "name": "Subject",
+        "value": "News and News Media",
+        "rank": 14
+      },
+      {
+        "name": "Person",
+        "value": "Wu, Timothy",
+        "rank": 15
+      },
+      {
+        "name": "Person",
+        "value": "Shah, Rajiv",
+        "rank": 16
+      },
+      {
+        "name": "Person",
+        "value": "Schreiber, Liev",
+        "rank": 17
+      },
+      {
+        "name": "Person",
+        "value": "Ripert, Eric",
+        "rank": 18
+      },
+      {
+        "name": "Person",
+        "value": "Poo, Ai-jen",
+        "rank": 19
+      },
+      {
+        "name": "Person",
+        "value": "Oren, Michael B",
+        "rank": 20
+      },
+      {
+        "name": "Person",
+        "value": "Moonves, Sara",
+        "rank": 21
+      },
+      {
+        "name": "Person",
+        "value": "Miliband, David",
+        "rank": 22
+      },
+      {
+        "name": "Person",
+        "value": "Blumenthal, Neil",
+        "rank": 23
+      },
+      {
+        "name": "Person",
+        "value": "Brous, Sharon",
+        "rank": 24
+      },
+      {
+        "name": "Person",
+        "value": "Brown, Priscilla Sims",
+        "rank": 25
+      },
+      {
+        "name": "Person",
+        "value": "Case, Stephen M",
+        "rank": 26
+      },
+      {
+        "name": "Person",
+        "value": "Clark, Suzanne P (1967- )",
+        "rank": 27
+      },
+      {
+        "name": "Person",
+        "value": "Conway, Ron",
+        "rank": 28
+      },
+      {
+        "name": "Person",
+        "value": "Couric, Katie",
+        "rank": 29
+      },
+      {
+        "name": "Person",
+        "value": "Gellert, Ryan (1972- )",
+        "rank": 30
+      },
+      {
+        "name": "Person",
+        "value": "Grant, Adam M",
+        "rank": 31
+      },
+      {
+        "name": "Person",
+        "value": "Greenblatt, Jonathan (1970- )",
+        "rank": 32
+      },
+      {
+        "name": "Person",
+        "value": "Hadfield, Chris",
+        "rank": 33
+      },
+      {
+        "name": "Person",
+        "value": "Haidt, Jonathan",
+        "rank": 34
+      },
+      {
+        "name": "Person",
+        "value": "Isaacson, Walter",
+        "rank": 35
+      },
+      {
+        "name": "Person",
+        "value": "Katyal, Neal K",
+        "rank": 36
+      },
+      {
+        "name": "Person",
+        "value": "Kloss, Karlie",
+        "rank": 37
+      },
+      {
+        "name": "Person",
+        "value": "Lee, Thomas H",
+        "rank": 38
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Guerin Blask for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12SP-dealbook-GB-Blumenthal-clgf/12SP-DB-GB-Blumenthal-clgf-articleLarge.jpg",
+        "height": 799,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12SP-dealbook-GB-Blumenthal-clgf/12SP-dealbook-GB-Blumenthal-clgf-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "13",
+    "print_section": "F",
+    "pub_date": "2024-12-11T19:40:19Z",
+    "section_name": "Business",
+    "snippet": "Industry leaders attending the conference were asked about artificial intelligence, the economy, international relations and more.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/7f6e12d1-cd99-5835-865f-e9f4b7e2fd71",
+    "web_url": "https://www.nytimes.com/2024/12/11/business/dealbook/leaders-advice-insights.html",
+    "word_count": 4262
+  },
+  {
+    "abstract": "Most members of a DealBook Summit panel described immense benefits from artificial intelligence and saw its risks as manageable.",
+    "byline": {
+      "original": "By Steve Lohr"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Technologists: Smarter-Than-Humans A.I. Will Likely Be Here by 2030",
+      "kicker": "",
+      "print_headline": "Smarter-Than-Humans A.I. Is Near"
+    },
+    "_id": "nyt://article/8ba5cf2e-23ab-56c3-aaa2-96a190ab8fb0",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "Anthropic AI LLC",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "Boston Dynamics",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Center for AI Safety (CAIS)",
+        "rank": 5
+      },
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "OpenAI Labs",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "Eugenia Kuyda, Peter Lee and Kevin Roose sat on a task force panel, “The A.I. Revolution,” at the DealBook Summit in New York on Dec. 4. ",
+      "credit": "Stephanie Mei-Ling for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12sp-dealbook-AI-taskforce-lee-zwkh/12sp-dealbook-AI-taskforce-lee-zwkh-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/12/multimedia/12sp-dealbook-AI-taskforce-lee-zwkh/12sp-dealbook-AI-taskforce-lee-zwkh-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "7",
+    "print_section": "F",
+    "pub_date": "2024-12-11T19:35:05Z",
+    "section_name": "Business",
+    "snippet": "Most members of a DealBook Summit panel described immense benefits from artificial intelligence and saw its risks as manageable.",
+    "source": "The New York Times",
+    "subsection_name": "DealBook",
+    "type_of_material": "News",
+    "uri": "nyt://article/8ba5cf2e-23ab-56c3-aaa2-96a190ab8fb0",
+    "web_url": "https://www.nytimes.com/2024/12/11/business/dealbook/technology-artificial-general-intelligence.html",
+    "word_count": 1454
+  },
+  {
+    "abstract": "The experimental tool can browse spreadsheets, shopping sites and other services, before taking action on behalf of the computer user.",
+    "byline": {
+      "original": "By Cade Metz and Nico Grant"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Google Unveils A.I. Agent That Can Use Websites on Its Own",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/088d2126-ae98-5888-b847-6a767bde5fa1",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "Google Inc",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Search Engines",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Chrome (Browser)",
+        "rank": 5
+      }
+    ],
+    "multimedia": {
+      "caption": "Google’s new prototype is called Mariner. Sundar Pichai, Google’s chief executive, said in a blog post that the developments “bring us closer to our vision of a universal assistant.”",
+      "credit": "Jason Henry for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/10/multimedia/GOOGLE-AI-file-czkq/GOOGLE-AI-file-czkq-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/10/multimedia/GOOGLE-AI-file-czkq/GOOGLE-AI-file-czkq-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-11T15:30:07Z",
+    "section_name": "Technology",
+    "snippet": "The experimental tool can browse spreadsheets, shopping sites and other services, before taking action on behalf of the computer user.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/088d2126-ae98-5888-b847-6a767bde5fa1",
+    "web_url": "https://www.nytimes.com/2024/12/11/technology/google-ai-agent-gemini.html",
+    "word_count": 595
+  },
+  {
+    "abstract": "In an unsigned order, the justices dismissed the case against the tech giant as “improvidently granted,” meaning they had concluded that it had been a mistake to take it up.",
+    "byline": {
+      "original": "By Adam Liptak"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Supreme Court Won’t Decide Nvidia Securities Fraud Case After All",
+      "kicker": "",
+      "print_headline": "Supreme Court Turns Back Nvidia Securities Fraud Case"
+    },
+    "_id": "nyt://article/00007b08-b837-5a0c-8061-db3210b52c63",
+    "keywords": [
+      {
+        "name": "Organization",
+        "value": "NVIDIA Corporation",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Decisions and Verdicts",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "Supreme Court (US)",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Securities and Commodities Violations",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Computer Chips",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Virtual Currency",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "Suits and Litigation (Civil)",
+        "rank": 8
+      }
+    ],
+    "multimedia": {
+      "caption": "The Supreme Court’s decision will leave in place an appeals court ruling that had let much of the case against Nvidia proceed.",
+      "credit": "Haiyun Jiang for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/06/multimedia/00dc-scotus-nvidia-topart-qzhc/00dc-scotus-nvidia-topart-qzhc-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/06/multimedia/00dc-scotus-nvidia-topart-qzhc/00dc-scotus-nvidia-topart-qzhc-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Washington",
+    "print_page": "15",
+    "print_section": "A",
+    "pub_date": "2024-12-11T15:18:32Z",
+    "section_name": "U.S.",
+    "snippet": "In an unsigned order, the justices dismissed the case against the tech giant as “improvidently granted,” meaning they had concluded that it had been a mistake to take it up.",
+    "source": "The New York Times",
+    "subsection_name": "Politics",
+    "type_of_material": "News",
+    "uri": "nyt://article/00007b08-b837-5a0c-8061-db3210b52c63",
+    "web_url": "https://www.nytimes.com/2024/12/11/us/politics/supreme-court-nvidia-securities-fraud.html",
+    "word_count": 411
+  },
+  {
+    "abstract": "Eli wasn’t finding a connection on the apps, so he did something drastic.",
+    "byline": {
+      "original": "By Anna Martin, Reva Goldberg, Emily Lang, Davis Land, Christina Djossa, Amy Pearl, Jen Poyant, Daniel Ramirez, Dan Powell, Diane Wong, Carole Sabouraud, Aman Sahota and Eli Tan"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Dating Apps Suck. A.I. Clones Are Making Them Even Weirder.",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/adcb4dd9-18aa-5c24-9a49-b917094dd14d",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Love (Emotion)",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Dating and Relationships",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Mobile Applications",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Television",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Podcasts",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Single Persons",
+        "rank": 7
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Illustration by Brian Rea",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/11/podcasts/11modernlove-AI-dating/11modernlove-AI-dating-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/11/podcasts/11modernlove-AI-dating/11modernlove-AI-dating-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Podcasts",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-11T10:02:35Z",
+    "section_name": "Podcasts",
+    "snippet": "Eli wasn’t finding a connection on the apps, so he did something drastic.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/adcb4dd9-18aa-5c24-9a49-b917094dd14d",
+    "web_url": "https://www.nytimes.com/2024/12/11/podcasts/dating-apps-suck-ai-clones-are-making-them-even-weirder.html",
+    "word_count": 420
+  },
+  {
+    "abstract": "Regulators are working around the clock to cement four years of tech policy ahead of the inauguration of President-elect Donald J. Trump.",
+    "byline": {
+      "original": "By Cecilia Kang"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Biden Administration Sprints to Tie Up Tech Loose Ends",
+      "kicker": "",
+      "print_headline": "White House In Blitz Mode In Final Days"
+    },
+    "_id": "nyt://article/4c3823c7-4d24-5f22-8cd0-3aacc3894892",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Computers and the Internet",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Regulation and Deregulation of Industry",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Antitrust Laws and Competition Issues",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Mergers, Acquisitions and Divestitures",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "Computer Chips",
+        "rank": 6
+      },
+      {
+        "name": "Organization",
+        "value": "Federal Trade Commission",
+        "rank": 7
+      },
+      {
+        "name": "Person",
+        "value": "Biden, Joseph R Jr",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 9
+      }
+    ],
+    "multimedia": {
+      "caption": "Regulators in President Biden’s administration are seeking to burnish what they view as a Democratic legacy of putting Silicon Valley on its heels.",
+      "credit": "Eric Lee/The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/11/28/multimedia/00Biden-Tech-jmvt/00Biden-Tech-jmvt-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/11/28/multimedia/00Biden-Tech-jmvt/00Biden-Tech-jmvt-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-10T15:53:10Z",
+    "section_name": "Technology",
+    "snippet": "Regulators are working around the clock to cement four years of tech policy ahead of the inauguration of President-elect Donald J. Trump.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/4c3823c7-4d24-5f22-8cd0-3aacc3894892",
+    "web_url": "https://www.nytimes.com/2024/12/10/technology/biden-tech-regulation.html",
+    "word_count": 995
+  },
+  {
+    "abstract": "The fine artist and illustrator Oliver Jeffers on climate change, A.I. and the idea that maybe everything is pretty much our fault.",
+    "byline": {
+      "original": "By Oliver Jeffers"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Nobody Is Coming to Save Us",
+      "kicker": "Turning Points: LENS",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/7417e0a9-7f9c-5657-8191-c940ba88fa19",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Books and Literature",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Global Warming",
+        "rank": 3
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Oliver Jeffers",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/09/multimedia/09tp-jeffers/09tp-jeffers-articleLarge.jpg",
+        "height": 409,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/09/multimedia/09tp-jeffers/09tp-jeffers-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-09T15:00:05Z",
+    "section_name": "Special Series",
+    "snippet": "The fine artist and illustrator Oliver Jeffers on climate change, A.I. and the idea that maybe everything is pretty much our fault.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/7417e0a9-7f9c-5657-8191-c940ba88fa19",
+    "web_url": "https://www.nytimes.com/2024/12/09/special-series/oliver-jeffers-2024-reflections.html",
+    "word_count": 580
+  },
+  {
+    "abstract": "The move by Chinese regulators came a week after the Biden administration expanded curbs on the sale of advanced U.S. technology to China.",
+    "byline": {
+      "original": "By Meaghan Tobin, John Liu, Ana Swanson and Tripp Mickle"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "China Opens Investigation Into Nvidia Over Potential Antitrust Violations",
+      "kicker": "",
+      "print_headline": "China Opens  Investigation  Into Nvidia  For Antitrust"
+    },
+    "_id": "nyt://article/c9daf0c1-5108-5dfc-9d61-34715efbe7ca",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Antitrust Laws and Competition Issues",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "United States International Relations",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "NVIDIA Corporation",
+        "rank": 4
+      },
+      {
+        "name": "Organization",
+        "value": "Mellanox Technologies Ltd",
+        "rank": 5
+      },
+      {
+        "name": "Location",
+        "value": "China",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Computer Chips",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "International Trade and World Market",
+        "rank": 8
+      }
+    ],
+    "multimedia": {
+      "caption": "Jensen Huang, the chief executive of Nvidia, which produces advanced chips that power A.I. systems.",
+      "credit": "Ritchie B Tongo/EPA, via Shutterstock",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/09/multimedia/09china-nvidia-lpcw/09china-nvidia-lpcw-articleLarge.jpg",
+        "height": 400,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/09/multimedia/09china-nvidia-lpcw/09china-nvidia-lpcw-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Business",
+    "print_page": "1",
+    "print_section": "B",
+    "pub_date": "2024-12-09T13:03:01Z",
+    "section_name": "Technology",
+    "snippet": "The move by Chinese regulators came a week after the Biden administration expanded curbs on the sale of advanced U.S. technology to China.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/c9daf0c1-5108-5dfc-9d61-34715efbe7ca",
+    "web_url": "https://www.nytimes.com/2024/12/09/technology/china-nvidia-investigation-antitrust-ai.html",
+    "word_count": 1006
+  },
+  {
+    "abstract": "Artificial intelligence, though shrouded in risk, promises a revolution in how we see the world.",
+    "byline": {
+      "original": "By Cai Guo-Qiang"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Art and A.I.: Parallel Worlds, Bound Together",
+      "kicker": "Turning Points: World Outlook",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/c570135f-bedb-5db4-8df6-b256910ccdbc",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Art",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Creativity",
+        "rank": 3
+      }
+    ],
+    "multimedia": {
+      "caption": "Cai Guo-Qiang (b. 1957, Quanzhou, China), “Resurrection: Proposal for the 2024 Paris Olympics,” 2024. Gunpowder on glass and mirror, 183 cm x 152.5 cm.",
+      "credit": "Photo by Mengjia Zhao, courtesy Cai Studio",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/08/multimedia/08tp-outlook/08tp-outlook-articleLarge.jpg",
+        "height": 409,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/08/multimedia/08tp-outlook/08tp-outlook-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-08T15:00:05Z",
+    "section_name": "Special Series",
+    "snippet": "Artificial intelligence, though shrouded in risk, promises a revolution in how we see the world.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/c570135f-bedb-5db4-8df6-b256910ccdbc",
+    "web_url": "https://www.nytimes.com/2024/12/08/special-series/art-creativity-artificial-intelligence.html",
+    "word_count": 644
+  },
+  {
+    "abstract": "Modern technology offers new possibilities for transforming teaching.",
+    "byline": {
+      "original": "By Anant Agarwal"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "How A.I. Can Revive a Love of Learning",
+      "kicker": "Turning Points: Guest Essay",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/fba1deba-c058-5a68-a563-83896d4996e4",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "E-Learning",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Education (K-12)",
+        "rank": 3
+      },
+      {
+        "name": "Organization",
+        "value": "EdX",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Teachers and School Employees",
+        "rank": 5
+      }
+    ],
+    "multimedia": {
+      "caption": "Students raise their hands during a math class at Khan Lab School in Palo Alto, Calif. Khan Lab School students are among the first schoolchildren in the United States to try out experimental conversational chatbots that aim to simulate one-on-one human tutoring.",
+      "credit": "Ulysses Ortega for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/07/multimedia/07tp-agarwal-fjzq/07tp-agarwal-fjzq-articleLarge.jpg",
+        "height": 450,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/07/multimedia/07tp-agarwal-fjzq/07tp-agarwal-fjzq-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-07T20:00:05Z",
+    "section_name": "Special Series",
+    "snippet": "Modern technology offers new possibilities for transforming teaching.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/fba1deba-c058-5a68-a563-83896d4996e4",
+    "web_url": "https://www.nytimes.com/2024/12/07/special-series/artificial-intelligence-schools-education.html",
+    "word_count": 1013
+  },
+  {
+    "abstract": "We asked a group of business leaders to consider how businesses can benefit from artificial intelligence.",
+    "byline": {
+      "original": "By The New York Times"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "A.I. Will Transform the Global Economy — if Humans Let It",
+      "kicker": "Turning Points",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/05acdcd0-7909-534d-8198-1fb536f1110e",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Labor and Jobs",
+        "rank": 2
+      },
+      {
+        "name": "Subject",
+        "value": "Innovation",
+        "rank": 3
+      },
+      {
+        "name": "Subject",
+        "value": "Economic Conditions and Trends",
+        "rank": 4
+      }
+    ],
+    "multimedia": {
+      "caption": "",
+      "credit": "Carolina Moscoso",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/07/multimedia/07tp-business/07tp-business-articleLarge.jpg",
+        "height": 409,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/07/multimedia/07tp-business/07tp-business-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "SpecialSections",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-07T18:00:07Z",
+    "section_name": "Special Series",
+    "snippet": "We asked a group of business leaders to consider how businesses can benefit from artificial intelligence.",
+    "source": "The New York Times",
+    "subsection_name": "",
+    "type_of_material": "News",
+    "uri": "nyt://article/05acdcd0-7909-534d-8198-1fb536f1110e",
+    "web_url": "https://www.nytimes.com/2024/12/07/special-series/ai-transform-global-economy.html",
+    "word_count": 2339
+  },
+  {
+    "abstract": "Elon Musk has mocked the Air Force for continuing to purchase expensive traditional fighter jets instead of drones. But military officials say human pilots are still needed.",
+    "byline": {
+      "original": "By Eric Lipton"
+    },
+    "document_type": "article",
+    "headline": {
+      "main": "Air Force Not Ready to Stop Buying Human-Piloted Jets",
+      "kicker": "",
+      "print_headline": ""
+    },
+    "_id": "nyt://article/0d130a8f-2680-5f66-83f1-e30f2a02ff0c",
+    "keywords": [
+      {
+        "name": "Subject",
+        "value": "Pilots",
+        "rank": 1
+      },
+      {
+        "name": "Subject",
+        "value": "Military Aircraft",
+        "rank": 2
+      },
+      {
+        "name": "Organization",
+        "value": "United States Air Force",
+        "rank": 3
+      },
+      {
+        "name": "Person",
+        "value": "Musk, Elon",
+        "rank": 4
+      },
+      {
+        "name": "Subject",
+        "value": "Airlines and Airplanes",
+        "rank": 5
+      },
+      {
+        "name": "Subject",
+        "value": "United States Defense and Military Forces",
+        "rank": 6
+      },
+      {
+        "name": "Subject",
+        "value": "Drones (Pilotless Planes)",
+        "rank": 7
+      },
+      {
+        "name": "Subject",
+        "value": "United States Politics and Government",
+        "rank": 8
+      },
+      {
+        "name": "Subject",
+        "value": "Artificial Intelligence",
+        "rank": 9
+      },
+      {
+        "name": "Subject",
+        "value": "Robots and Robotics",
+        "rank": 10
+      },
+      {
+        "name": "Subject",
+        "value": "F-35 Airplane",
+        "rank": 11
+      },
+      {
+        "name": "Organization",
+        "value": "Defense Department",
+        "rank": 12
+      }
+    ],
+    "multimedia": {
+      "caption": "An F-35A aircraft. The Air Force is moving to build and buy its first generation of robotic fighter jets, which will cost about $30 million each, compared with about $80 million for an F-35.",
+      "credit": "Philip Cheung for The New York Times",
+      "default": {
+        "url": "https://static01.nyt.com/images/2024/12/06/multimedia/06dc-airforce-01-lwqf/06dc-airforce-01-lwqf-articleLarge.jpg",
+        "height": 801,
+        "width": 600
+      },
+      "thumbnail": {
+        "url": "https://static01.nyt.com/images/2024/12/06/multimedia/06dc-airforce-01-lwqf/06dc-airforce-01-lwqf-thumbStandard.jpg",
+        "height": 75,
+        "width": 75
+      }
+    },
+    "news_desk": "Washington",
+    "print_page": "",
+    "print_section": "",
+    "pub_date": "2024-12-06T18:57:57Z",
+    "section_name": "U.S.",
+    "snippet": "Elon Musk has mocked the Air Force for continuing to purchase expensive traditional fighter jets instead of drones. But military officials say human pilots are still needed.",
+    "source": "The New York Times",
+    "subsection_name": "Politics",
+    "type_of_material": "News",
+    "uri": "nyt://article/0d130a8f-2680-5f66-83f1-e30f2a02ff0c",
+    "web_url": "https://www.nytimes.com/2024/12/06/us/politics/air-force-fighter-jets-ai.html",
+    "word_count": 973
+  }
+]

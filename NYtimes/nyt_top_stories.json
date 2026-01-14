@@ -1,0 +1,1916 @@
+{
+  "status": "OK",
+  "copyright": "Copyright (c) 2026 The New York Times Company. All Rights Reserved.",
+  "section": "home",
+  "last_updated": "2026-01-13T11:09:46-05:00",
+  "num_results": 30,
+  "results": [
+    {
+      "section": "business",
+      "subsection": "economy",
+      "title": "Food Prices Were Stubbornly High Last Year",
+      "abstract": "Beef, coffee and produce were among the items that surged in price, inflation data showed.",
+      "url": "https://www.nytimes.com/2026/01/13/business/economy/inflation-cpi-report-food-prices.html",
+      "uri": "nyt://article/666c49ae-2571-5d78-97ff-7ae0f7f26a75",
+      "byline": "By Madeleine Ngo",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T11:01:16-05:00",
+      "created_date": "2026-01-13T09:45:15-05:00",
+      "published_date": "2026-01-13T09:45:15-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Food",
+        "Prices (Fares, Fees and Rates)",
+        "United States Politics and Government",
+        "Agriculture and Farming"
+      ],
+      "org_facet": [
+        "Federal Trade Commission"
+      ],
+      "per_facet": [
+        "Trump, Donald J"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-inflation-klbh/13dc-inflation-klbh-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The increase in food prices could frustrate consumers who have been facing higher costs at the grocery store for years.",
+          "copyright": "Ruth Fremson/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-inflation-klbh/13dc-inflation-klbh-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The increase in food prices could frustrate consumers who have been facing higher costs at the grocery store for years.",
+          "copyright": "Ruth Fremson/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-inflation-klbh/13dc-inflation-klbh-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The increase in food prices could frustrate consumers who have been facing higher costs at the grocery store for years.",
+          "copyright": "Ruth Fremson/The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "podcasts",
+      "subsection": "the-headlines",
+      "title": "Minnesota Sues to Stop Federal ‘Invasion,’ and Iranians Describe a ‘Blood Bath’",
+      "abstract": "Plus, the rise of at-home medical tests.",
+      "url": "https://www.nytimes.com/2026/01/13/podcasts/the-headlines/minnesota-trump-lawsuit-iran-protests.html",
+      "uri": "nyt://article/a3717d70-0c33-5f66-adc9-b378dadda4aa",
+      "byline": "By Tracy Mumford, Will Jarvis and Ian Stewart",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T06:33:27-05:00",
+      "created_date": "2026-01-13T06:00:16-05:00",
+      "published_date": "2026-01-13T06:00:16-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Federal Actions in US Cities",
+        "Federal-State Relations (US)",
+        "Illegal Immigration",
+        "Transgender",
+        "US Strikes on Alleged Drug Traffickers (2025- )",
+        "Demonstrations, Protests and Riots"
+      ],
+      "org_facet": [
+        "Immigration and Customs Enforcement (US)",
+        "Supreme Court (US)"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Good, Renee Nicole (1988-2026)"
+      ],
+      "geo_facet": [
+        "Minnesota",
+        "Iran"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13theheadlines-suing-mhqk/13theheadlines-suing-mhqk-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Jacob Frey, the mayor of Minneapolis, speaking at a news conference at City Hall on Monday.",
+          "copyright": "Jamie Kelter Davis for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13theheadlines-suing-mhqk/13theheadlines-suing-mhqk-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Jacob Frey, the mayor of Minneapolis, speaking at a news conference at City Hall on Monday.",
+          "copyright": "Jamie Kelter Davis for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13theheadlines-suing-mhqk/13theheadlines-suing-mhqk-thumbLarge-v2.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Jacob Frey, the mayor of Minneapolis, speaking at a news conference at City Hall on Monday.",
+          "copyright": "Jamie Kelter Davis for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "Facing Contempt Threat, Clintons Refuse to Testify in Epstein Inquiry",
+      "abstract": "The couple denounced the efforts by Representative James R. Comer, the chairman of the Oversight Committee, to force them to appear, setting the stage for a legal battle.",
+      "url": "https://www.nytimes.com/2026/01/13/us/politics/bill-hillary-clinton-testimony-epstein-inquiry-contempt.html",
+      "uri": "nyt://article/cbe312f5-46da-573b-847b-ccb2b7d8271b",
+      "byline": "By Annie Karni",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:21:10-05:00",
+      "created_date": "2026-01-13T09:38:59-05:00",
+      "published_date": "2026-01-13T09:38:59-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "United States Politics and Government",
+        "Letters",
+        "Ethics and Official Misconduct"
+      ],
+      "org_facet": [
+        "House Committee on Oversight and Government Reform",
+        "Republican Party"
+      ],
+      "per_facet": [
+        "Clinton, Bill",
+        "Clinton, Hillary Rodham",
+        "Comer, James R",
+        "Epstein, Jeffrey E (1953- )"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-clintons-mtlq/13dc-clintons-mtlq-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Representative James R. Comer has repeatedly threatened to hold Bill and Hillary Clinton in contempt if they failed to appear for live depositions behind closed doors.",
+          "copyright": "Kenny Holston/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-clintons-mtlq/13dc-clintons-mtlq-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Representative James R. Comer has repeatedly threatened to hold Bill and Hillary Clinton in contempt if they failed to appear for live depositions behind closed doors.",
+          "copyright": "Kenny Holston/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13dc-clintons-mtlq/13dc-clintons-mtlq-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Representative James R. Comer has repeatedly threatened to hold Bill and Hillary Clinton in contempt if they failed to appear for live depositions behind closed doors.",
+          "copyright": "Kenny Holston/The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "middleeast",
+      "title": "‘Shoot to Kill’: Accounts of Brutal Crackdown Emerge From Iran",
+      "abstract": "As many as 3,000 feared dead as witnesses describe government forces firing on unarmed protesters.",
+      "url": "https://www.nytimes.com/2026/01/13/world/middleeast/iran-protester-deaths.html",
+      "uri": "nyt://article/6ed94743-1f04-57ee-91e8-1303a5276938",
+      "byline": "By Erika Solomon, Farnaz Fassihi, Sanam Mahoozi and Sanjana Varghese",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:13:36-05:00",
+      "created_date": "2026-01-13T05:32:04-05:00",
+      "published_date": "2026-01-13T05:32:04-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Demonstrations, Protests and Riots",
+        "Human Rights and Human Rights Violations"
+      ],
+      "org_facet": [],
+      "per_facet": [],
+      "geo_facet": [
+        "Iran"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-casualties-bvgt/13int-iran-casualties-bvgt-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 2048,
+          "width": 1366,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An image taken from social media and verified by The New York Times shows people looking for relatives as bodies piled up outside Tehran’s forensics laboratory on Sunday.",
+          "copyright": "via Reuters"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-casualties-bvgt/13int-iran-casualties-bvgt-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An image taken from social media and verified by The New York Times shows people looking for relatives as bodies piled up outside Tehran’s forensics laboratory on Sunday.",
+          "copyright": "via Reuters"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-casualties-bvgt/13int-iran-casualties-bvgt-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An image taken from social media and verified by The New York Times shows people looking for relatives as bodies piled up outside Tehran’s forensics laboratory on Sunday.",
+          "copyright": "via Reuters"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "middleeast",
+      "title": "Trump Urges Iranians to Keep Up Antigovernment Protests",
+      "abstract": "“HELP IS ON ITS WAY,” President Trump said on social media. He has threatened to intervene militarily on behalf of the protesters if Iran uses lethal force.",
+      "url": "https://www.nytimes.com/2026/01/13/world/middleeast/trump-iran-antigovernment-protests.html",
+      "uri": "nyt://article/a27be42f-5f44-57de-8d79-65b91d82399d",
+      "byline": "By Abdi Latif Dahir and Leily Nikounazar",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:35:29-05:00",
+      "created_date": "2026-01-13T10:29:04-05:00",
+      "published_date": "2026-01-13T10:29:04-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Computers and the Internet",
+        "Human Rights and Human Rights Violations",
+        "Embargoes and Sanctions",
+        "Politics and Government",
+        "Currency",
+        "Iran-Israel War (2025- )",
+        "Demonstrations, Protests and Riots"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Trump, Donald J",
+        "Khamenei, Ali",
+        "Amini, Mahsa (2000-22)"
+      ],
+      "geo_facet": [
+        "Iran",
+        "Tehran (Iran)"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-calls-qjph/13int-iran-calls-qjph-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A burned-out building in Tehran on Saturday.",
+          "copyright": "Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-calls-qjph/13int-iran-calls-qjph-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A burned-out building in Tehran on Saturday.",
+          "copyright": "Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-calls-qjph/13int-iran-calls-qjph-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A burned-out building in Tehran on Saturday.",
+          "copyright": "Getty Images"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "middleeast",
+      "title": "Deposed Shah’s Son Seeks Center Stage Amid Iran Protests",
+      "abstract": "Reza Pahlavi, living in exile in the United States, has long marketed himself as a future leader of Iran. His father’s repressive legacy casts a long shadow.",
+      "url": "https://www.nytimes.com/2026/01/13/world/middleeast/iran-protests-shah-son-pahlavi.html",
+      "uri": "nyt://article/ac94f1cb-712e-5950-ad90-42171a07afc2",
+      "byline": "By Aaron Boxerman",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T06:39:20-05:00",
+      "created_date": "2026-01-13T05:28:11-05:00",
+      "published_date": "2026-01-13T05:28:11-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Politics and Government",
+        "Demonstrations, Protests and Riots",
+        "United States International Relations",
+        "International Relations",
+        "Elections",
+        "Human Rights and Human Rights Violations"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Pahlavi, Reza (1960- )",
+        "Trump, Donald J",
+        "Pahlavi, Mohammed Reza"
+      ],
+      "geo_facet": [
+        "Iran",
+        "United States"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-shah-klhc/13int-iran-shah-klhc-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1383,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A demonstration in London on Sunday called on the British prime minister to support the Iranian people. Some Iranian protesters have rallied around Reza Pahlavi, the exiled son of the last shah of Iran.",
+          "copyright": "Isabel Infantes/Reuters"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-shah-klhc/13int-iran-shah-klhc-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A demonstration in London on Sunday called on the British prime minister to support the Iranian people. Some Iranian protesters have rallied around Reza Pahlavi, the exiled son of the last shah of Iran.",
+          "copyright": "Isabel Infantes/Reuters"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-iran-shah-klhc/13int-iran-shah-klhc-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A demonstration in London on Sunday called on the British prime minister to support the Iranian people. Some Iranian protesters have rallied around Reza Pahlavi, the exiled son of the last shah of Iran.",
+          "copyright": "Isabel Infantes/Reuters"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "dining",
+      "subsection": "",
+      "title": "That Restaurant You Love Will Close One Day. What to Do?",
+      "abstract": "Beloved places to dine out are portals to past versions of ourselves. But they keep disappearing.",
+      "url": "https://www.nytimes.com/2026/01/13/dining/favorite-restaurants-closing-visits.html",
+      "uri": "nyt://article/6e76fe4c-7743-5ce2-af4a-932b3578416a",
+      "byline": "By Tejal Rao",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T11:02:53-05:00",
+      "created_date": "2026-01-13T05:02:12-05:00",
+      "published_date": "2026-01-13T05:02:12-05:00",
+      "material_type_facet": "",
+      "kicker": "critic’s notebook",
+      "des_facet": [
+        "Restaurants"
+      ],
+      "org_facet": [
+        "Birdie G's (Santa Monica, Calif, Restaurant)",
+        "Here's Looking at You (Los Angeles, Calif, Restaurant)"
+      ],
+      "per_facet": [
+        "Fox, Jeremy (1976- )"
+      ],
+      "geo_facet": [
+        "Los Angeles (Calif)"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/FD-REST-NOTEBOOK-webpromo-01-qhlk/FD-REST-NOTEBOOK-webpromo-01-qhlk-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Tag Christof for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/FD-REST-NOTEBOOK-webpromo-01-qhlk/FD-REST-NOTEBOOK-webpromo-01-qhlk-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Tag Christof for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/FD-REST-NOTEBOOK-webpromo-01-qhlk/FD-REST-NOTEBOOK-webpromo-01-qhlk-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Tag Christof for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "Facing Political Pressure, Trump Seeks Answer to Rising Housing Costs",
+      "abstract": "White House officials have explored a vast array of ideas as the president looks to unfurl a housing affordability plan at an economic conference this month.",
+      "url": "https://www.nytimes.com/2026/01/13/us/politics/trump-housing-costs.html",
+      "uri": "nyt://article/f1c025a9-7839-57e2-aa5e-da1467f916c3",
+      "byline": "By Tony Romm",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:02:34-05:00",
+      "created_date": "2026-01-13T05:02:34-05:00",
+      "published_date": "2026-01-13T05:02:34-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "United States Politics and Government",
+        "United States Economy",
+        "Inflation (Economics)",
+        "Real Estate and Housing (Residential)",
+        "Building (Construction)",
+        "Zoning",
+        "Mortgages",
+        "Interest Rates",
+        "Banking and Financial Institutions",
+        "Regulation and Deregulation of Industry"
+      ],
+      "org_facet": [
+        "Federal Home Loan Mortgage Corp (Freddie Mac)",
+        "Federal National Mortgage Assn (Fannie Mae)",
+        "Federal Reserve System"
+      ],
+      "per_facet": [
+        "Trump, Donald J"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-housing-01-qvmz/12dc-trump-housing-01-qvmz-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Home prices have soared in recent years, climbing nearly 55 percent from the first quarter of 2020 to the third quarter of 2025.",
+          "copyright": "Mike Belleme for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-housing-01-qvmz/12dc-trump-housing-01-qvmz-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Home prices have soared in recent years, climbing nearly 55 percent from the first quarter of 2020 to the third quarter of 2025.",
+          "copyright": "Mike Belleme for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-housing-01-qvmz/12dc-trump-housing-01-qvmz-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Home prices have soared in recent years, climbing nearly 55 percent from the first quarter of 2020 to the third quarter of 2025.",
+          "copyright": "Mike Belleme for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "The Quest to ‘Make America Fertile Again’ Stalls Under Trump",
+      "abstract": "Administration officials have been urging Americans to get married and procreate, but some conservatives are frustrated by a lack of action.",
+      "url": "https://www.nytimes.com/2026/01/13/us/politics/trump-birthrates-infertility.html",
+      "uri": "nyt://article/b13093ad-d667-5e25-9fa2-35e184df8b40",
+      "byline": "By Caroline Kitchener",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:07:06-05:00",
+      "created_date": "2026-01-13T05:00:41-05:00",
+      "published_date": "2026-01-13T05:00:41-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "United States Politics and Government",
+        "Conservatism (US Politics)",
+        "Tax Credits, Deductions and Exemptions",
+        "Infertility",
+        "Birth Rates",
+        "In Vitro Fertilization"
+      ],
+      "org_facet": [
+        "Americans United for Life",
+        "Heritage Foundation"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Vance, J D",
+        "Duffy, Sean P",
+        "Kennedy, Robert F Jr",
+        "Miller, Katie Rose",
+        "Miller, Stephen (1985- )"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00dc-trump-families-zkbt/00dc-trump-families-zkbt-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 2048,
+          "width": 1366,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Some Republican lawmakers and conservative policy groups have pushed unsuccessfully to significantly expand tax credits for families.",
+          "copyright": "Emily Elconin for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00dc-trump-families-zkbt/00dc-trump-families-zkbt-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Some Republican lawmakers and conservative policy groups have pushed unsuccessfully to significantly expand tax credits for families.",
+          "copyright": "Emily Elconin for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00dc-trump-families-zkbt/00dc-trump-families-zkbt-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Some Republican lawmakers and conservative policy groups have pushed unsuccessfully to significantly expand tax credits for families.",
+          "copyright": "Emily Elconin for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "F.B.I. Inquiry Into ICE Shooting Is Examining Victim’s Possible Ties to Activist Groups",
+      "abstract": "Former department officials warned that such a broad inquiry raised the specter that forms of political protests could be criminalized.",
+      "url": "https://www.nytimes.com/2026/01/12/us/politics/fbi-renee-good-ice-shooting.html",
+      "uri": "nyt://article/0abf93fe-6fde-5699-9465-94068e141276",
+      "byline": "By Alan Feuer, Glenn Thrush and Devlin Barrett",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:07:13-05:00",
+      "created_date": "2026-01-12T18:46:41-05:00",
+      "published_date": "2026-01-12T18:46:41-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "United States Politics and Government",
+        "Federal Actions in US Cities",
+        "Police Brutality, Misconduct and Shootings",
+        "Demonstrations, Protests and Riots",
+        "Terrorism",
+        "Illegal Immigration"
+      ],
+      "org_facet": [
+        "Federal Bureau of Investigation",
+        "Homeland Security Department",
+        "Justice Department",
+        "Immigration and Customs Enforcement (US)"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Vance, J D",
+        "Bondi, Pamela J",
+        "Noem, Kristi",
+        "Good, Renee Nicole (1988-2026)",
+        "Ross, Jonathan (ICE Agent)"
+      ],
+      "geo_facet": [
+        "Minneapolis (Minn)"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-minnesota-zpbf/12dc-minnesota-zpbf-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A memorial for Renee Good on Jan. 7 close to where she had been shot and killed by a federal agent hours earlier.",
+          "copyright": "David Guttenfelder/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-minnesota-zpbf/12dc-minnesota-zpbf-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A memorial for Renee Good on Jan. 7 close to where she had been shot and killed by a federal agent hours earlier.",
+          "copyright": "David Guttenfelder/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-minnesota-zpbf/12dc-minnesota-zpbf-thumbLarge-v2.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A memorial for Renee Good on Jan. 7 close to where she had been shot and killed by a federal agent hours earlier.",
+          "copyright": "David Guttenfelder/The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "Trump Has Another Justification for the Shooting of Renee Good: Disrespect",
+      "abstract": "President Trump suggested that Renee Good’s “highly disrespectful” attitude toward law enforcement played a role in her fatal shooting by an ICE agent.",
+      "url": "https://www.nytimes.com/2026/01/12/us/politics/trump-shooting-renee-good-ice.html",
+      "uri": "nyt://article/b4e38706-1c75-59fc-bcbb-b450862621af",
+      "byline": "By Luke Broadwater and Katie Rogers",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:36:59-05:00",
+      "created_date": "2026-01-12T20:08:23-05:00",
+      "published_date": "2026-01-12T20:08:23-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "live-detached",
+        "Police Brutality, Misconduct and Shootings",
+        "United States Politics and Government",
+        "Demonstrations, Protests and Riots",
+        "Civil Rights and Liberties",
+        "Illegal Immigration"
+      ],
+      "org_facet": [
+        "Immigration and Customs Enforcement (US)"
+      ],
+      "per_facet": [
+        "Good, Renee Nicole (1988-2026)",
+        "Ross, Jonathan (ICE Agent)",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Minneapolis (Minn)"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-minnesota-cbqj/12dc-trump-minnesota-cbqj-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Mr. Trump’s shifting remarks have raised questions about whether the administration will put any limits on the tactics ICE agents may use.",
+          "copyright": "Doug Mills/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-minnesota-cbqj/12dc-trump-minnesota-cbqj-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Mr. Trump’s shifting remarks have raised questions about whether the administration will put any limits on the tactics ICE agents may use.",
+          "copyright": "Doug Mills/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-trump-minnesota-cbqj/12dc-trump-minnesota-cbqj-thumbLarge-v2.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Mr. Trump’s shifting remarks have raised questions about whether the administration will put any limits on the tactics ICE agents may use.",
+          "copyright": "Doug Mills/The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "health",
+      "subsection": "",
+      "title": "’Shrooms Lead the Pack in Psychedelic Medicine, but Rollout Is Bumpy",
+      "abstract": "Psilocybin-assisted therapy is legal in three states, but access has so far been limited and expensive.",
+      "url": "https://www.nytimes.com/2026/01/13/health/shrooms-lead-the-pack-in-psychedelic-medicine-but-rollout-is-bumpy.html",
+      "uri": "nyt://article/8b0570e9-ac2b-5168-97c6-c50f7b2f1a2f",
+      "byline": "By Andrew Jacobs",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:56:16-05:00",
+      "created_date": "2026-01-13T03:00:10-05:00",
+      "published_date": "2026-01-13T03:00:10-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Psychedelic and Hallucinogenic Drugs",
+        "Psilocybin Mushrooms",
+        "Mental Health and Disorders",
+        "Regulation and Deregulation of Industry",
+        "Depression (Mental)",
+        "Post-Traumatic Stress Disorder",
+        "Therapy and Rehabilitation",
+        "States (US)"
+      ],
+      "org_facet": [
+        "Food and Drug Administration"
+      ],
+      "per_facet": [],
+      "geo_facet": [
+        "Oregon",
+        "Colorado",
+        "New Mexico",
+        "United States"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/00HS-psilocybin-01-vpmf/00HS-psilocybin-01-vpmf-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1536,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Dr. Bonny Koeber prepared a therapy room with sage before a patient arrived from New York for psilocybin therapy at Satya Therapeutics in Ashland, Ore.",
+          "copyright": "Mason Trinca for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/00HS-psilocybin-01-vpmf/00HS-psilocybin-01-vpmf-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Dr. Bonny Koeber prepared a therapy room with sage before a patient arrived from New York for psilocybin therapy at Satya Therapeutics in Ashland, Ore.",
+          "copyright": "Mason Trinca for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/00HS-psilocybin-01-vpmf/00HS-psilocybin-01-vpmf-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Dr. Bonny Koeber prepared a therapy room with sage before a patient arrived from New York for psilocybin therapy at Satya Therapeutics in Ashland, Ore.",
+          "copyright": "Mason Trinca for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "politics",
+      "title": "U.S. Attacked Boat With Aircraft That Looked Like a Civilian Plane",
+      "abstract": "Even accepting the Trump administration’s claim that there is an armed conflict with suspected drug runners, the laws of war bar “perfidy.”",
+      "url": "https://www.nytimes.com/2026/01/12/us/politics/us-boat-attacks-law.html",
+      "uri": "nyt://article/6160c499-77e2-5eef-8ad2-1d77b2b40219",
+      "byline": "By Charlie Savage, Eric Schmitt, John Ismay, Julian E. Barnes, Riley Mellen and Christiaan Triebert",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T08:48:46-05:00",
+      "created_date": "2026-01-12T18:20:02-05:00",
+      "published_date": "2026-01-12T18:20:02-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "United States Defense and Military Forces",
+        "Military Aircraft",
+        "War Crimes, Genocide and Crimes Against Humanity",
+        "United States Politics and Government",
+        "Smuggling",
+        "Drug Cartels",
+        "Drug Abuse and Traffic",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [
+        "Defense Department",
+        "United States Special Operations Command"
+      ],
+      "per_facet": [
+        "Hegseth, Pete",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Venezuela"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Defense Secretary Pete Hegseth in the Capitol last week.",
+          "copyright": "Kenny Holston/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Defense Secretary Pete Hegseth in the Capitol last week.",
+          "copyright": "Kenny Holston/The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Defense Secretary Pete Hegseth in the Capitol last week.",
+          "copyright": "Kenny Holston/The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "business",
+      "subsection": "",
+      "title": "Venezuela’s Oil Riches Are Years Off, but Winners and Losers Will Emerge",
+      "abstract": "Companies that already have operations in the country stand to benefit, but those that have profited from a standoff between Caracas and Washington could lose out.",
+      "url": "https://www.nytimes.com/2026/01/13/business/venezuela-oil-winners-losers.html",
+      "uri": "nyt://article/007e5b38-8c04-568f-a28c-7d8f80711769",
+      "byline": "By Stanley Reed",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:29:19-05:00",
+      "created_date": "2026-01-13T05:03:11-05:00",
+      "published_date": "2026-01-13T05:03:11-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Oil (Petroleum) and Gasoline",
+        "International Relations",
+        "Refineries"
+      ],
+      "org_facet": [
+        "Chevron Corporation",
+        "Eni SpA",
+        "Repsol SA",
+        "Shell Plc",
+        "Organization of the Petroleum Exporting Countries"
+      ],
+      "per_facet": [
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Venezuela",
+        "Canada"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13biz-vz-oil-winners-01-gqjm/13biz-vz-oil-winners-01-gqjm-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An oil refinery in Venezuela in 2020. Despite its massive oil reserves, Venezuela produces about 1 percent of the world’s oil. ",
+          "copyright": "Adriana Loureiro Fernandez for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13biz-vz-oil-winners-01-gqjm/13biz-vz-oil-winners-01-gqjm-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An oil refinery in Venezuela in 2020. Despite its massive oil reserves, Venezuela produces about 1 percent of the world’s oil. ",
+          "copyright": "Adriana Loureiro Fernandez for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13biz-vz-oil-winners-01-gqjm/13biz-vz-oil-winners-01-gqjm-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "An oil refinery in Venezuela in 2020. Despite its massive oil reserves, Venezuela produces about 1 percent of the world’s oil. ",
+          "copyright": "Adriana Loureiro Fernandez for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "business",
+      "subsection": "media",
+      "title": "‘We Need to Be the News’: Inside Bari Weiss’s Bumpy Revamp at CBS",
+      "abstract": "Her reimagining of “CBS Evening News” is under heavy scrutiny, and even became a punchline on her own network on Sunday at the Golden Globes.",
+      "url": "https://www.nytimes.com/2026/01/13/business/media/cbs-evening-news-bari-weiss.html",
+      "uri": "nyt://article/24d88459-d101-5aa9-b42c-6c28fa763a75",
+      "byline": "By Michael M. Grynbaum and Benjamin Mullin",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:09:03-05:00",
+      "created_date": "2026-01-13T05:00:54-05:00",
+      "published_date": "2026-01-13T05:00:54-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "News and News Media",
+        "Television"
+      ],
+      "org_facet": [
+        "CBS News",
+        "Free Press, The",
+        "Paramount Global"
+      ],
+      "per_facet": [
+        "Dokoupil, Tony",
+        "Ellison, David (1983- )",
+        "Glaser, Nikki",
+        "Weiss, Bari"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12BIZ-CBS-1-qkhb/12BIZ-CBS-1-qkhb-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Manhattan studios of CBS, where Bari Weiss has been making changes at “CBS Evening News” since becoming editor in chief in October. ",
+          "copyright": "Lucia Vazquez for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12BIZ-CBS-1-qkhb/12BIZ-CBS-1-qkhb-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Manhattan studios of CBS, where Bari Weiss has been making changes at “CBS Evening News” since becoming editor in chief in October. ",
+          "copyright": "Lucia Vazquez for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12BIZ-CBS-1-qkhb/12BIZ-CBS-1-qkhb-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Manhattan studios of CBS, where Bari Weiss has been making changes at “CBS Evening News” since becoming editor in chief in October. ",
+          "copyright": "Lucia Vazquez for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "business",
+      "subsection": "",
+      "title": "Why China Is Suddenly Obsessed With American Poverty",
+      "abstract": "State media, embracing the gaming phrase “kill line,” is asserting China’s political superiority over the United States, deflecting focus on China’s own economic challenges.",
+      "url": "https://www.nytimes.com/2026/01/13/business/china-american-poverty.html",
+      "uri": "nyt://article/c67cdd9d-ee44-5b93-8e30-3b32ab7c0c7a",
+      "byline": "By Li Yuan",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:26:41-05:00",
+      "created_date": "2026-01-13T00:00:06-05:00",
+      "published_date": "2026-01-13T00:00:06-05:00",
+      "material_type_facet": "",
+      "kicker": "the new new world",
+      "des_facet": [
+        "Propaganda",
+        "Income Inequality",
+        "United States Economy",
+        "Poverty",
+        "Censorship",
+        "Social Media",
+        "News and News Media",
+        "Politics and Government"
+      ],
+      "org_facet": [
+        "Communist Party of China"
+      ],
+      "per_facet": [
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "China"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/14/business/00nw-line/00nw-line-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1434,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Doris Liou"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/14/business/00nw-line/00nw-line-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Doris Liou"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/14/business/00nw-line/00nw-line-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Doris Liou"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "",
+      "title": "What Seniors Are Writing About in Their College Admissions Essays",
+      "abstract": "Some students are still mentioning their race or immigrant status as the Trump administration cracks down on diversity efforts. But many are avoiding sensitive aspects of their identity.",
+      "url": "https://www.nytimes.com/2026/01/13/us/college-admissions-essays-affirmative-action-racial-identity.html",
+      "uri": "nyt://article/38088651-0e60-550b-b3b9-e063e910433f",
+      "byline": "By Bernard Mokam",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:19:57-05:00",
+      "created_date": "2026-01-13T05:00:19-05:00",
+      "published_date": "2026-01-13T05:00:19-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Colleges and Universities",
+        "Admissions Standards",
+        "Minorities",
+        "Race and Ethnicity",
+        "Illegal Immigration",
+        "Diversity Initiatives"
+      ],
+      "org_facet": [
+        "Harvard University",
+        "Rice University",
+        "Colorado College"
+      ],
+      "per_facet": [],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00nat-admissions-essays-03-fvjh/00nat-admissions-essays-03-fvjh-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Zhi McMillan, a senior from Virginia, highlighted in his essay an experience at a historical burial ground for African Americans.",
+          "copyright": "KT Kanazawich for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00nat-admissions-essays-03-fvjh/00nat-admissions-essays-03-fvjh-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Zhi McMillan, a senior from Virginia, highlighted in his essay an experience at a historical burial ground for African Americans.",
+          "copyright": "KT Kanazawich for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00nat-admissions-essays-03-fvjh/00nat-admissions-essays-03-fvjh-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Zhi McMillan, a senior from Virginia, highlighted in his essay an experience at a historical burial ground for African Americans.",
+          "copyright": "KT Kanazawich for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "asia",
+      "title": "At This Office Park, Scamming the World Was the Business",
+      "abstract": "Times journalists got a rare look inside one of the compounds where the online fraud industry makes its billions. Inspirational slogans (“Keep going”) were just the start.",
+      "url": "https://www.nytimes.com/2026/01/13/world/asia/myanmar-scam-center.html",
+      "uri": "nyt://article/9cda4936-1e22-5080-aff7-d9a7084e6154",
+      "byline": "By Hannah Beech and Jes Aznar",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T06:49:23-05:00",
+      "created_date": "2026-01-13T05:00:46-05:00",
+      "published_date": "2026-01-13T05:00:46-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "War and Armed Conflicts",
+        "Frauds and Swindling",
+        "Organized Crime",
+        "Robberies and Thefts",
+        "Karen (Ethnic Group)"
+      ],
+      "org_facet": [
+        "Karen National Liberation Army (Myanmar)"
+      ],
+      "per_facet": [],
+      "geo_facet": [
+        "China",
+        "Myanmar",
+        "Thailand",
+        "Taiwan"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/01/multimedia/00int-myanmar-scams-01-vpht/00int-myanmar-scams-01-vpht-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Shunda Park scam complex in Karen State, Myanmar, in December.",
+          "copyright": ""
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/01/multimedia/00int-myanmar-scams-01-vpht/00int-myanmar-scams-01-vpht-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Shunda Park scam complex in Karen State, Myanmar, in December.",
+          "copyright": ""
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/01/multimedia/00int-myanmar-scams-01-vpht/00int-myanmar-scams-01-vpht-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The Shunda Park scam complex in Karen State, Myanmar, in December.",
+          "copyright": ""
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "asia",
+      "title": "Inside the Scam Complex’s Detailed Playbook",
+      "abstract": "The scammers at a vast office park in Myanmar wielded deepfake technology, doctored videos and pinpoint conversational ploys that differed by the ages and nationalities of their victims.",
+      "url": "https://www.nytimes.com/2026/01/13/world/asia/myanmar-scam-complex-fraud.html",
+      "uri": "nyt://article/30bad7d3-a66a-5282-b103-12b674cfe911",
+      "byline": "By Hannah Beech",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:00:34-05:00",
+      "created_date": "2026-01-13T05:00:34-05:00",
+      "published_date": "2026-01-13T05:00:34-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Frauds and Swindling",
+        "Impostors (Criminal)",
+        "Organized Crime",
+        "War and Armed Conflicts"
+      ],
+      "org_facet": [],
+      "per_facet": [],
+      "geo_facet": [
+        "Myanmar"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00int-myanmar-scams-explainer-videocover-fzwm/00int-myanmar-scams-explainer-videocover-fzwm-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Jes Aznar for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00int-myanmar-scams-explainer-videocover-fzwm/00int-myanmar-scams-explainer-videocover-fzwm-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Jes Aznar for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/02/multimedia/00int-myanmar-scams-explainer-videocover-fzwm/00int-myanmar-scams-explainer-videocover-fzwm-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Jes Aznar for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "arts",
+      "subsection": "",
+      "title": "Scott Adams, Audacious Creator of the ‘Dilbert’ Comic Strip, Dies at 68",
+      "abstract": "His chronicle of a corporate cubicle dweller was widely distributed until racist comments on his podcast led newspapers to cut their ties with him.",
+      "url": "https://www.nytimes.com/2026/01/13/arts/scott-adams-dead.html",
+      "uri": "nyt://article/216fc4fd-2832-5891-ae11-56755e54aa42",
+      "byline": "By Richard Sandomir",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T11:01:39-05:00",
+      "created_date": "2026-01-13T10:47:07-05:00",
+      "published_date": "2026-01-13T10:47:07-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Comic Books and Strips",
+        "Cartoons and Cartoonists",
+        "Newspapers",
+        "Deaths (Obituaries)",
+        "Workplace Environment",
+        "Race and Ethnicity",
+        "Dilbert (Comic Strip)"
+      ],
+      "org_facet": [
+        "Rasmussen Reports"
+      ],
+      "per_facet": [
+        "Adams, Scott"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2025/10/27/multimedia/00adams-qthl/00adams-qthl-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Scott Adams in 2014 in his home office in Pleasanton, Calif. For more than 30 years, his comic strip, “Dilbert,” chronicled the absurdities of the high-tech workplace and skewered management. ",
+          "copyright": "Lea Suzuki/The San Francisco Chronicle, via Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2025/10/27/multimedia/00adams-qthl/00adams-qthl-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Scott Adams in 2014 in his home office in Pleasanton, Calif. For more than 30 years, his comic strip, “Dilbert,” chronicled the absurdities of the high-tech workplace and skewered management. ",
+          "copyright": "Lea Suzuki/The San Francisco Chronicle, via Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2025/10/27/multimedia/00adams-qthl/00adams-qthl-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Scott Adams in 2014 in his home office in Pleasanton, Calif. For more than 30 years, his comic strip, “Dilbert,” chronicled the absurdities of the high-tech workplace and skewered management. ",
+          "copyright": "Lea Suzuki/The San Francisco Chronicle, via Getty Images"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "",
+      "title": "Newsom Vows to Stop Proposed Billionaire Tax in California",
+      "abstract": "Gov. Gavin Newsom said he was working behind the scenes to block a proposed tax on billionaires’ wealth and was committed to defeating the measure if it reached the ballot.",
+      "url": "https://www.nytimes.com/2026/01/13/us/newsom-billionaire-tax-california.html",
+      "uri": "nyt://article/e3d5eab7-056a-527c-9156-de6160477c58",
+      "byline": "By Laurel Rosenhall",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T06:42:05-05:00",
+      "created_date": "2026-01-13T00:13:45-05:00",
+      "published_date": "2026-01-13T00:13:45-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Taxation",
+        "Law and Legislation",
+        "Referendums",
+        "High Net Worth Individuals"
+      ],
+      "org_facet": [
+        "Service Employees International Union"
+      ],
+      "per_facet": [
+        "Newsom, Gavin"
+      ],
+      "geo_facet": [
+        "California"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/NAT-NEWSOM-TAX-cpwl/NAT-NEWSOM-TAX-cpwl-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1366,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“This will be defeated — there’s no question in my mind,” Gov. Gavin Newsom said of the proposal.",
+          "copyright": "Max Whittaker for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/NAT-NEWSOM-TAX-cpwl/NAT-NEWSOM-TAX-cpwl-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“This will be defeated — there’s no question in my mind,” Gov. Gavin Newsom said of the proposal.",
+          "copyright": "Max Whittaker for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/NAT-NEWSOM-TAX-cpwl/NAT-NEWSOM-TAX-cpwl-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“This will be defeated — there’s no question in my mind,” Gov. Gavin Newsom said of the proposal.",
+          "copyright": "Max Whittaker for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "nyregion",
+      "subsection": "",
+      "title": "A Governor’s Legacy: Fewer Shootings, Free College and Covid Deaths",
+      "abstract": "After eight years as governor of New Jersey, Philip D. Murphy, a former ambassador to Germany and Goldman-Sachs executive, is leaving office. Mikie Sherrill will be sworn in on Jan. 20.",
+      "url": "https://www.nytimes.com/2026/01/13/nyregion/phil-murphy-legacy-new-jersey-governor.html",
+      "uri": "nyt://article/91e61213-b898-5898-8d97-168788676985",
+      "byline": "By Tracey Tully",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:08:48-05:00",
+      "created_date": "2026-01-13T03:00:12-05:00",
+      "published_date": "2026-01-13T03:00:12-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Governors (US)",
+        "Politics and Government"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Murphy, Philip D (1957- )"
+      ],
+      "geo_facet": [
+        "New Jersey"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13met-murphy-legacy-01-tpcq/13met-murphy-legacy-01-tpcq-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "In Gov. Philip D. Murphy’s eight years in office, he had many wins, but also several crises that made headlines.",
+          "copyright": "Bryan Anselm for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13met-murphy-legacy-01-tpcq/13met-murphy-legacy-01-tpcq-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "In Gov. Philip D. Murphy’s eight years in office, he had many wins, but also several crises that made headlines.",
+          "copyright": "Bryan Anselm for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13met-murphy-legacy-01-tpcq/13met-murphy-legacy-01-tpcq-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "In Gov. Philip D. Murphy’s eight years in office, he had many wins, but also several crises that made headlines.",
+          "copyright": "Bryan Anselm for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "opinion",
+      "subsection": "",
+      "title": "In Venezuela, Trump Has Put Himself in a Box",
+      "abstract": "Allowing the remnants of Maduro’s regime to retain authority, even temporarily, is a potentially catastrophic mistake.",
+      "url": "https://www.nytimes.com/2026/01/13/opinion/trump-premature-victory-venezuela.html",
+      "uri": "nyt://article/dd5f19e8-f795-5cf0-a725-c58da30f251c",
+      "byline": "By John R. Bolton",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T08:10:19-05:00",
+      "created_date": "2026-01-13T05:02:52-05:00",
+      "published_date": "2026-01-13T05:02:52-05:00",
+      "material_type_facet": "",
+      "kicker": "Guest Essay",
+      "des_facet": [
+        "United States International Relations",
+        "Bay of Pigs Invasion (1961)",
+        "US-Venezuela Conflict (2025- )",
+        "Demonstrations, Protests and Riots",
+        "Political Prisoners",
+        "Authoritarianism (Theory and Philosophy)"
+      ],
+      "org_facet": [
+        "State Department",
+        "United States Agency for International Development"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Maduro, Nicolas",
+        "Rodriguez, Delcy (1969- )",
+        "Cabello, Diosdado",
+        "Rubio, Marco",
+        "Kennedy, John Fitzgerald",
+        "Eisenhower, Dwight David"
+      ],
+      "geo_facet": [
+        "Caracas (Venezuela)",
+        "Havana (Cuba)",
+        "Spain"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13bolton-fwml/13bolton-fwml-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 2000,
+          "width": 1600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Brendan Smialowski/Agence France-Presse — Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13bolton-fwml/13bolton-fwml-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Brendan Smialowski/Agence France-Presse — Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13bolton-fwml/13bolton-fwml-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Brendan Smialowski/Agence France-Presse — Getty Images"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "opinion",
+      "subsection": "",
+      "title": "I’m Betting That OpenAI Will Go Broke",
+      "abstract": "Artificial intelligence’s promise is real. But some of the most prominent A.I. companies might not make it.",
+      "url": "https://www.nytimes.com/2026/01/13/opinion/openai-ai-bubble-financing.html",
+      "uri": "nyt://article/e1e20651-458c-5b39-a82b-80be16dd547e",
+      "byline": "By Sebastian Mallaby",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:54:20-05:00",
+      "created_date": "2026-01-13T05:01:04-05:00",
+      "published_date": "2026-01-13T05:01:04-05:00",
+      "material_type_facet": "",
+      "kicker": "Guest Essay",
+      "des_facet": [
+        "Artificial Intelligence",
+        "Computers and the Internet",
+        "Innovation"
+      ],
+      "org_facet": [
+        "Microsoft Corp",
+        "Google Inc",
+        "Meta Platforms Inc"
+      ],
+      "per_facet": [
+        "Altman, Samuel H"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/opinion/12mallaby-image/12mallaby-image-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 2048,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Fortunate Joaquin"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/opinion/12mallaby-image/12mallaby-image-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Fortunate Joaquin"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/opinion/12mallaby-image/12mallaby-image-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Fortunate Joaquin"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "arts",
+      "subsection": "television",
+      "title": "Jon Stewart Skewers Trump as ‘Acting President of Venezuela’",
+      "abstract": "“Doesn’t your oath of office to America have a noncompete?” the “Daily Show” host asked President Trump.",
+      "url": "https://www.nytimes.com/2026/01/13/arts/television/late-night-trump-venezuela.html",
+      "uri": "nyt://article/b90aad55-1229-5f56-b2fd-ff20b0530d0d",
+      "byline": "By Trish Bendix",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T02:30:46-05:00",
+      "created_date": "2026-01-13T02:30:46-05:00",
+      "published_date": "2026-01-13T02:30:46-05:00",
+      "material_type_facet": "",
+      "kicker": "Late Night ROUNDUP",
+      "des_facet": [
+        "Television",
+        "Jimmy Kimmel Live (TV Program)",
+        "The Tonight Show (TV Program)",
+        "Late Show with Stephen Colbert (TV Program)",
+        "Late Night with Seth Meyers (TV Program)",
+        "The Daily Show with Jon Stewart (TV Program)"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Kimmel, Jimmy",
+        "Fallon, Jimmy",
+        "Meyers, Seth",
+        "Stewart, Jon"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/arts/13latenight/13latenight-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 685,
+          "width": 1195,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“Did you somehow Trump Casino the United States?” Jon Stewart said of the president on Monday.",
+          "copyright": "Comedy Central"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/arts/13latenight/13latenight-threeByTwoSmallAt2X-v2.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“Did you somehow Trump Casino the United States?” Jon Stewart said of the president on Monday.",
+          "copyright": "Comedy Central"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/arts/13latenight/13latenight-thumbLarge-v2.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "“Did you somehow Trump Casino the United States?” Jon Stewart said of the president on Monday.",
+          "copyright": "Comedy Central"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "us",
+      "subsection": "",
+      "title": "Ask The Morning: ICE and Deportations",
+      "abstract": "Have questions about the Trump administration’s deportation efforts? We will try to find answers.",
+      "url": "https://www.nytimes.com/2026/01/13/us/ask-the-morning-ice-and-deportations.html",
+      "uri": "nyt://article/76b1a5c2-f002-5f3b-add6-9f1ff6266f2e",
+      "byline": "By the staff of The Morning",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:03:54-05:00",
+      "created_date": "2026-01-13T05:03:54-05:00",
+      "published_date": "2026-01-13T05:03:54-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "internal-reader-callout",
+        "Illegal Immigration",
+        "Immigration and Emigration"
+      ],
+      "org_facet": [
+        "Immigration and Customs Enforcement (US)"
+      ],
+      "per_facet": [],
+      "geo_facet": [],
+      "multimedia": null,
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "asia",
+      "title": "Prosecutors Demand Death Penalty for South Korea’s Ousted Leader",
+      "abstract": "Former President Yoon Suk Yeol faces an insurrection​ charge after his failed attempt to put his country under martial law in 2024.",
+      "url": "https://www.nytimes.com/2026/01/13/world/asia/south-korea-yoon-death-penalty.html",
+      "uri": "nyt://article/24e9736b-804c-5649-90c8-47f3e73a3a31",
+      "byline": "By Choe Sang-Hun",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:19:29-05:00",
+      "created_date": "2026-01-13T10:19:29-05:00",
+      "published_date": "2026-01-13T10:19:29-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Martial Law",
+        "Capital Punishment",
+        "Special Prosecutors (Independent Counsel)"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Yoon Suk-yeol"
+      ],
+      "geo_facet": [
+        "South Korea"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-skorea-yoon-lzbg/13int-skorea-yoon-lzbg-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1292,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Commuters watched South Korea’s ousted former President Yoon Suk Yeol on television, at a train station in Seoul, the capital, in December.",
+          "copyright": "Ahn Young-Joon/Associated Press"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-skorea-yoon-lzbg/13int-skorea-yoon-lzbg-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Commuters watched South Korea’s ousted former President Yoon Suk Yeol on television, at a train station in Seoul, the capital, in December.",
+          "copyright": "Ahn Young-Joon/Associated Press"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-skorea-yoon-lzbg/13int-skorea-yoon-lzbg-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Commuters watched South Korea’s ousted former President Yoon Suk Yeol on television, at a train station in Seoul, the capital, in December.",
+          "copyright": "Ahn Young-Joon/Associated Press"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "climate",
+      "subsection": "",
+      "title": "U.S. Emissions Jumped in 2025 as Coal Power Rebounded",
+      "abstract": "The increase in planet-warming emissions came after two years of decline as demand for electricity has been surging.",
+      "url": "https://www.nytimes.com/2026/01/13/climate/us-emissions-2025-coal-power.html",
+      "uri": "nyt://article/de9110b2-e0bd-55a1-8890-edce3e48af5d",
+      "byline": "By Brad Plumer",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T05:33:58-05:00",
+      "created_date": "2026-01-13T05:02:05-05:00",
+      "published_date": "2026-01-13T05:02:05-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Global Warming",
+        "Greenhouse Gas Emissions",
+        "United States Politics and Government",
+        "Coal",
+        "Solar Energy",
+        "Electric Light and Power",
+        "Regulation and Deregulation of Industry",
+        "Oil (Petroleum) and Gasoline"
+      ],
+      "org_facet": [
+        "Environmental Protection Agency",
+        "Energy Department",
+        "Rhodium Group LLC",
+        "Interior Department"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Biden, Joseph R Jr"
+      ],
+      "geo_facet": [
+        "United States"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13cli-emissions-zwkf/13cli-emissions-zwkf-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A coal-fired power plant near Emmett, Kan. Demand for power has started surging in recent years amid a boom in data centers, an upswing of domestic manufacturing and the spread of electric vehicles.",
+          "copyright": "Charlie Riedel/Associated Press"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13cli-emissions-zwkf/13cli-emissions-zwkf-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A coal-fired power plant near Emmett, Kan. Demand for power has started surging in recent years amid a boom in data centers, an upswing of domestic manufacturing and the spread of electric vehicles.",
+          "copyright": "Charlie Riedel/Associated Press"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13cli-emissions-zwkf/13cli-emissions-zwkf-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A coal-fired power plant near Emmett, Kan. Demand for power has started surging in recent years amid a boom in data centers, an upswing of domestic manufacturing and the spread of electric vehicles.",
+          "copyright": "Charlie Riedel/Associated Press"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "world",
+      "subsection": "europe",
+      "title": "Marine Le Pen Is Appealing a Conviction That Bars Her From Office. Here’s What to Know.",
+      "abstract": "Ms. Le Pen, whose far-right party leads polls in France, was convicted last year of embezzlement. The outcome of her appeal, which started on Tuesday, will determine if she can run for president next year.",
+      "url": "https://www.nytimes.com/2026/01/13/world/europe/marine-le-pen-trial-appeal-electoral-ban.html",
+      "uri": "nyt://article/76ed10fd-99e7-5ea7-9233-0022900641d3",
+      "byline": "By Ségolène Le Stradic and Catherine Porter",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T09:18:20-05:00",
+      "created_date": "2026-01-13T09:13:39-05:00",
+      "published_date": "2026-01-13T09:13:39-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [],
+      "org_facet": [],
+      "per_facet": [
+        "Le Pen, Marine"
+      ],
+      "geo_facet": [
+        "Europe",
+        "France"
+      ],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-france-trial-01-pmgc/13int-france-trial-01-pmgc-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1365,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Supporters with pictures of Marine Le Pen, the French far-right leader, last year after a court barred her from running for office for five years.",
+          "copyright": "Dmitry Kostyukov for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-france-trial-01-pmgc/13int-france-trial-01-pmgc-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Supporters with pictures of Marine Le Pen, the French far-right leader, last year after a court barred her from running for office for five years.",
+          "copyright": "Dmitry Kostyukov for The New York Times"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/13/multimedia/13int-france-trial-01-pmgc/13int-france-trial-01-pmgc-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Supporters with pictures of Marine Le Pen, the French far-right leader, last year after a court barred her from running for office for five years.",
+          "copyright": "Dmitry Kostyukov for The New York Times"
+        }
+      ],
+      "short_url": ""
+    },
+    {
+      "section": "business",
+      "subsection": "media",
+      "title": "Gourmet Magazine Is Back. It’s Not Exactly Sanctioned.",
+      "abstract": "The defunct food publication is re-emerging as a newsletter, with new leadership and zero approval from its original owner.",
+      "url": "https://www.nytimes.com/2026/01/13/business/media/gourmet-magazine-newsletter.html",
+      "uri": "nyt://article/ed42b34b-5be5-5a03-b973-0d1fed384241",
+      "byline": "By Jessica Testa",
+      "item_type": "Article",
+      "updated_date": "2026-01-13T10:51:35-05:00",
+      "created_date": "2026-01-13T09:11:02-05:00",
+      "published_date": "2026-01-13T09:11:02-05:00",
+      "material_type_facet": "",
+      "kicker": "",
+      "des_facet": [
+        "Magazines",
+        "Trademarks and Trade Names",
+        "Media"
+      ],
+      "org_facet": [
+        "Gourmet",
+        "Gourmet (Magazine)",
+        "Conde Nast Publications Inc"
+      ],
+      "per_facet": [
+        "Reichl, Ruth"
+      ],
+      "geo_facet": [],
+      "multimedia": [
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/BIZ-GOURMET-1-lgfb/BIZ-GOURMET-1-lgfb-superJumbo.jpg",
+          "format": "Super Jumbo",
+          "height": 1238,
+          "width": 2048,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "On Tuesday, Gourmet will be rebooted as an online newsletter on the platform Ghost.",
+          "copyright": "Mario Tama/Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/BIZ-GOURMET-1-lgfb/BIZ-GOURMET-1-lgfb-threeByTwoSmallAt2X.jpg",
+          "format": "threeByTwoSmallAt2X",
+          "height": 400,
+          "width": 600,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "On Tuesday, Gourmet will be rebooted as an online newsletter on the platform Ghost.",
+          "copyright": "Mario Tama/Getty Images"
+        },
+        {
+          "url": "https://static01.nyt.com/images/2026/01/12/multimedia/BIZ-GOURMET-1-lgfb/BIZ-GOURMET-1-lgfb-thumbLarge.jpg",
+          "format": "Large Thumbnail",
+          "height": 150,
+          "width": 150,
+          "type": "image",
+          "subtype": "photo",
+          "caption": "On Tuesday, Gourmet will be rebooted as an online newsletter on the platform Ghost.",
+          "copyright": "Mario Tama/Getty Images"
+        }
+      ],
+      "short_url": ""
+    }
+  ]
+}

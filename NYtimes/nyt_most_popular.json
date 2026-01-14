@@ -1,0 +1,1286 @@
+{
+  "status": "OK",
+  "copyright": "Copyright (c) 2026 The New York Times Company.  All Rights Reserved.",
+  "num_results": 20,
+  "results": [
+    {
+      "uri": "nyt://article/645ef9ae-e6b4-5336-a096-99ac6f7b133d",
+      "url": "https://www.nytimes.com/2026/01/06/nyregion/george-conway-congress-manhattan.html",
+      "id": 100000010618047,
+      "asset_id": 100000010618047,
+      "source": "New York Times",
+      "published_date": "2026-01-06",
+      "updated": "2026-01-06 22:47:22",
+      "section": "New York",
+      "subsection": "",
+      "nytdsection": "new york",
+      "adx_keywords": "United States Politics and Government;Conservatism (US Politics);Storming of the US Capitol (Jan, 2021);Elections, House of Representatives;Conway, George T III;Conway, Kellyanne;Trump, Donald J;Democratic Party;House of Representatives;Republican Party;Chelsea (Manhattan, NY)",
+      "column": null,
+      "byline": "By Nicholas Fandos",
+      "type": "Article",
+      "title": "George Conway, a Trump Foe, Changes Home and Party to Run for Congress",
+      "abstract": "The former conservative has moved from the Washington suburbs to Manhattan and will run for an open House seat in a heavily Democratic district.",
+      "des_facet": [
+        "United States Politics and Government",
+        "Conservatism (US Politics)",
+        "Storming of the US Capitol (Jan, 2021)",
+        "Elections, House of Representatives"
+      ],
+      "org_facet": [
+        "Democratic Party",
+        "House of Representatives",
+        "Republican Party"
+      ],
+      "per_facet": [
+        "Conway, George T III",
+        "Conway, Kellyanne",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Chelsea (Manhattan, NY)"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "George Conway has moved from the Washington, D.C., suburbs to Manhattan’s Chelsea neighborhood.",
+          "copyright": "James Estrin/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06met-conway-01-vmht/06met-conway-01-vmht-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06met-conway-01-vmht/06met-conway-01-vmht-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06met-conway-01-vmht/06met-conway-01-vmht-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/3895f4f3-58a8-5cc7-8ec0-080f9dacc7d2",
+      "url": "https://www.nytimes.com/2026/01/05/well/health-benefits-sleep-consistency.html",
+      "id": 100000010557299,
+      "asset_id": 100000010557299,
+      "source": "New York Times",
+      "published_date": "2026-01-05",
+      "updated": "2026-01-12 22:38:14",
+      "section": "Well",
+      "subsection": "",
+      "nytdsection": "well",
+      "adx_keywords": "Sleep;Biorhythms;Research;Mental Health and Disorders;Content Type: Service;Habits and Routines (Behavior);Dementia;Sunlight;internal-open-access-from-nl",
+      "column": null,
+      "byline": "By Caroline Hopkins Legaspi",
+      "type": "Article",
+      "title": "One Sleep Habit Experts Wish You Would Adopt",
+      "abstract": "Working this overlooked practice into your sleep routine could have real benefits for your health.",
+      "des_facet": [
+        "Sleep",
+        "Biorhythms",
+        "Research",
+        "Mental Health and Disorders",
+        "Content Type: Service",
+        "Habits and Routines (Behavior)",
+        "Dementia",
+        "Sunlight",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [],
+      "per_facet": [],
+      "geo_facet": [],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Joyce Lee for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/13/multimedia/04WELL-SLEEP-SECRET1-pmcz/04WELL-SLEEP-SECRET1-pmcz-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/13/multimedia/04WELL-SLEEP-SECRET1-pmcz/04WELL-SLEEP-SECRET1-pmcz-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/13/multimedia/04WELL-SLEEP-SECRET1-pmcz/04WELL-SLEEP-SECRET1-pmcz-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/5962595d-4585-53d4-b4b6-22f801e77cff",
+      "url": "https://www.nytimes.com/2026/01/07/us/politics/trump-venezuela-helicopter.html",
+      "id": 100000010629321,
+      "asset_id": 100000010629321,
+      "source": "New York Times",
+      "published_date": "2026-01-07",
+      "updated": "2026-01-08 11:54:25",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "US-Venezuela Conflict (2025- );Military Aircraft;United States Defense and Military Forces;United States International Relations;Trump, Donald J;Maduro, Nicolas;Caracas (Venezuela);Venezuela",
+      "column": null,
+      "byline": "By Eric Schmitt and Greg Jaffe",
+      "type": "Article",
+      "title": "A Close Call for U.S. Commandos and an Emboldened Trump",
+      "abstract": "As a damaged U.S. helicopter struggled to stay aloft over Venezuela’s capital, the success of the entire operation hung in the balance.",
+      "des_facet": [
+        "US-Venezuela Conflict (2025- )",
+        "Military Aircraft",
+        "United States Defense and Military Forces",
+        "United States International Relations"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Trump, Donald J",
+        "Maduro, Nicolas"
+      ],
+      "geo_facet": [
+        "Caracas (Venezuela)",
+        "Venezuela"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Miguel J. Rodriguez Carrillo/Agence France-Presse — Getty Images",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07dc-trump-raid-promo-lfjt/07dc-trump-raid-promo-lfjt-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07dc-trump-raid-promo-lfjt/07dc-trump-raid-promo-lfjt-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07dc-trump-raid-promo-lfjt/07dc-trump-raid-promo-lfjt-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/35bb3b85-0952-5710-9ce9-23971e554e3f",
+      "url": "https://www.nytimes.com/2026/01/08/us/minnesota-ice-shooting-news.html",
+      "id": 100000010631654,
+      "asset_id": 100000010631654,
+      "source": "New York Times",
+      "published_date": "2026-01-08",
+      "updated": "2026-01-10 10:38:15",
+      "section": "U.S.",
+      "subsection": "",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Police Brutality, Misconduct and Shootings;Federal Actions in US Cities;Demonstrations, Protests and Riots;Illegal Immigration;Federal-State Relations (US);Good, Renee Nicole (1988-2026);Ross, Jonathan (ICE Agent);Immigration and Customs Enforcement (US);National Guard;Minneapolis (Minn);Minnesota",
+      "column": null,
+      "byline": "By Nicholas Bogel-Burroughs, Mitch Smith and Jacey Fortin",
+      "type": "Article",
+      "title": "More Agents Head to Minnesota as U.S. Takes Over Shooting Investigation",
+      "abstract": "A day after an ICE agent fatally shot a 37-year-old woman in Minneapolis, the governor activated the state’s National Guard, and 100 more federal agents were also being deployed.",
+      "des_facet": [
+        "Police Brutality, Misconduct and Shootings",
+        "Federal Actions in US Cities",
+        "Demonstrations, Protests and Riots",
+        "Illegal Immigration",
+        "Federal-State Relations (US)"
+      ],
+      "org_facet": [
+        "Immigration and Customs Enforcement (US)",
+        "National Guard"
+      ],
+      "per_facet": [
+        "Good, Renee Nicole (1988-2026)",
+        "Ross, Jonathan (ICE Agent)"
+      ],
+      "geo_facet": [
+        "Minneapolis (Minn)",
+        "Minnesota"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Federal agents attempted to disperse demonstrators outside of a federal building near Minneapolis on Thursday morning.",
+          "copyright": "David Guttenfelder/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-minnesota-1-dg-bltz/08nat-minnesota-1-dg-bltz-thumbStandard-v2.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-minnesota-1-dg-bltz/08nat-minnesota-1-dg-bltz-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-minnesota-1-dg-bltz/08nat-minnesota-1-dg-bltz-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/d4a432a0-346c-5a5a-a6f3-a443ae0d9bf5",
+      "url": "https://www.nytimes.com/2026/01/07/movies/nick-reiner-lawyer-alan-jackson.html",
+      "id": 100000010619135,
+      "asset_id": 100000010619135,
+      "source": "New York Times",
+      "published_date": "2026-01-07",
+      "updated": "2026-01-08 12:41:18",
+      "section": "Movies",
+      "subsection": "",
+      "nytdsection": "movies",
+      "adx_keywords": "Murders, Attempted Murders and Homicides;Legal Profession;Public Defenders and Court-Appointed Lawyers (Criminal);Reiner, Nick;Reiner, Rob;Reiner, Michele Singer;Jackson, Alan Jay (1965- );Los Angeles (Calif)",
+      "column": null,
+      "byline": "By Tim Arango and Matt Stevens",
+      "type": "Article",
+      "title": "Nick Reiner’s Lawyer Removes Himself From Murder Case",
+      "abstract": "Mr. Reiner, who is charged with killing his parents, will now be represented by a public defender. His arraignment has been rescheduled for next month.",
+      "des_facet": [
+        "Murders, Attempted Murders and Homicides",
+        "Legal Profession",
+        "Public Defenders and Court-Appointed Lawyers (Criminal)"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Reiner, Nick",
+        "Reiner, Rob",
+        "Reiner, Michele Singer",
+        "Jackson, Alan Jay (1965- )"
+      ],
+      "geo_facet": [
+        "Los Angeles (Calif)"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Nick Reiner was charged with two counts of first-degree murder. If he is convicted, he could face a life sentence without parole or the death penalty.",
+          "copyright": "Richard Shotwell/Invision, via Associated Press",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2025/12/16/multimedia/reiner-arraignment/16reiner-promo-7pm-ctzq-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2025/12/16/multimedia/reiner-arraignment/16reiner-promo-7pm-ctzq-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2025/12/16/multimedia/reiner-arraignment/16reiner-promo-7pm-ctzq-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/a5dac8d0-b85a-5715-bf45-a2b92dd3752d",
+      "url": "https://www.nytimes.com/2026/01/06/opinion/venezuela-american-history-trump.html",
+      "id": 100000010624519,
+      "asset_id": 100000010624519,
+      "source": "New York Times",
+      "published_date": "2026-01-06",
+      "updated": "2026-01-08 00:06:38",
+      "section": "Opinion",
+      "subsection": "",
+      "nytdsection": "opinion",
+      "adx_keywords": "United States Politics and Government;United States International Relations;US-Venezuela Conflict (2025- );United States Defense and Military Forces;Persian Gulf War;Democracy (Theory and Philosophy);Authoritarianism (Theory and Philosophy);Trump, Donald J;Bush, George;Iraq",
+      "column": null,
+      "byline": "By Ben Rhodes",
+      "type": "Article",
+      "title": "Trump Is Falling for a Trap We Could All See Coming",
+      "abstract": "Trump’s increasing belligerence abroad should raise alarm about more than the fate of Venezuela.",
+      "des_facet": [
+        "United States Politics and Government",
+        "United States International Relations",
+        "US-Venezuela Conflict (2025- )",
+        "United States Defense and Military Forces",
+        "Persian Gulf War",
+        "Democracy (Theory and Philosophy)",
+        "Authoritarianism (Theory and Philosophy)"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Trump, Donald J",
+        "Bush, George"
+      ],
+      "geo_facet": [
+        "Iraq"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Illustration by The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/opinion/06Rhodes-01/06Rhodes-01-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/opinion/06Rhodes-01/06Rhodes-01-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/opinion/06Rhodes-01/06Rhodes-01-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/48bbe2cf-85c0-5ebb-86a8-7135dfc35e88",
+      "url": "https://www.nytimes.com/2026/01/09/arts/music/washington-national-opera-kennedy-center.html",
+      "id": 100000010631753,
+      "asset_id": 100000010631753,
+      "source": "New York Times",
+      "published_date": "2026-01-09",
+      "updated": "2026-01-10 22:23:28",
+      "section": "Arts",
+      "subsection": "Music",
+      "nytdsection": "arts",
+      "adx_keywords": "Opera;Box Office Sales;United States Politics and Government;Zambello, Francesca;Trump, Donald J;Washington National Opera;Kennedy, John F, Center for the Performing Arts;Washington (DC)",
+      "column": null,
+      "byline": "By Adam Nagourney",
+      "type": "Article",
+      "title": "Washington National Opera Is Leaving the Kennedy Center",
+      "abstract": "The opera, which has performed at the arts center since 1971, was concerned about declines in attendance and donations during President Trump’s second term.",
+      "des_facet": [
+        "Opera",
+        "Box Office Sales",
+        "United States Politics and Government"
+      ],
+      "org_facet": [
+        "Washington National Opera",
+        "Kennedy, John F, Center for the Performing Arts"
+      ],
+      "per_facet": [
+        "Zambello, Francesca",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Washington (DC)"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Washington National Opera officials contend that exiting the Kennedy Center would also give it more control over programming decisions.",
+          "copyright": "Kenny Holston for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00cul-kennedy-opera-wpkt/00cul-kennedy-opera-wpkt-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00cul-kennedy-opera-wpkt/00cul-kennedy-opera-wpkt-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/00cul-kennedy-opera-wpkt/00cul-kennedy-opera-wpkt-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/0e6f5208-e85d-59e7-9ff8-c535fb838b6e",
+      "url": "https://www.nytimes.com/2026/01/05/us/trump-venezuela-drug-cartel-de-los-soles.html",
+      "id": 100000010623274,
+      "asset_id": 100000010623274,
+      "source": "New York Times",
+      "published_date": "2026-01-05",
+      "updated": "2026-01-06 21:42:07",
+      "section": "U.S.",
+      "subsection": "",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Drug Abuse and Traffic;United States Politics and Government;US-Venezuela Conflict (2025- );Drug Cartels;Maduro, Nicolas;Rubio, Marco;Trump, Donald J;Chavez, Hugo;Bove, Emil;Cartel de Los Soles;Tren de Aragua (Gang)",
+      "column": null,
+      "byline": "By Charlie Savage",
+      "type": "Article",
+      "title": "Justice Dept. Drops Claim That Venezuela’s ‘Cartel de los Soles’ Is an Actual Group",
+      "abstract": "Last year, before capturing President Nicolás Maduro, the Trump administration designated a Venezuelan slang term for drug corruption in the military as a terrorist organization and said he led it.",
+      "des_facet": [
+        "Drug Abuse and Traffic",
+        "United States Politics and Government",
+        "US-Venezuela Conflict (2025- )",
+        "Drug Cartels"
+      ],
+      "org_facet": [
+        "Cartel de Los Soles",
+        "Tren de Aragua (Gang)"
+      ],
+      "per_facet": [
+        "Maduro, Nicolas",
+        "Rubio, Marco",
+        "Trump, Donald J",
+        "Chavez, Hugo",
+        "Bove, Emil"
+      ],
+      "geo_facet": [],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "President Nicolás Maduro in 2024. In a revised indictment, the Justice Department abandoned its claims that “Cartel de los Soles” was an actual organization.",
+          "copyright": "Alejandro Cegarra for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/dc-cartel-2-chmv/dc-cartel-2-chmv-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/dc-cartel-2-chmv/dc-cartel-2-chmv-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/dc-cartel-2-chmv/dc-cartel-2-chmv-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/2e9d654e-437e-59e4-8966-72ffe54a442c",
+      "url": "https://www.nytimes.com/2026/01/08/us/renee-good-ice-minneapolis.html",
+      "id": 100000010633181,
+      "asset_id": 100000010633181,
+      "source": "New York Times",
+      "published_date": "2026-01-08",
+      "updated": "2026-01-10 10:30:12",
+      "section": "U.S.",
+      "subsection": "",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Police Brutality, Misconduct and Shootings;Colleges and Universities;Poetry and Poets;Good, Renee Nicole (1988-2026);Old Dominion University;Immigration and Customs Enforcement (US);Minneapolis (Minn)",
+      "column": null,
+      "byline": "By Jazmine Ulloa",
+      "type": "Article",
+      "title": "Renee Good’s Time at Old Dominion Included an Award-Winning Poem",
+      "abstract": "“What I saw in her work was a writer that was trying to illuminate the lives of others,” a faculty member recalled.",
+      "des_facet": [
+        "Police Brutality, Misconduct and Shootings",
+        "Colleges and Universities",
+        "Poetry and Poets"
+      ],
+      "org_facet": [
+        "Old Dominion University",
+        "Immigration and Customs Enforcement (US)"
+      ],
+      "per_facet": [
+        "Good, Renee Nicole (1988-2026)"
+      ],
+      "geo_facet": [
+        "Minneapolis (Minn)"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A vigil was held on Wednesday night at the location on Portland Avenue in Minneapolis where Renee Nicole Good was shot and killed by a federal agent. ",
+          "copyright": "David Guttenfelder/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08NAT-GOOD-ODU-top-zflv/08NAT-GOOD-ODU-top-zflv-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08NAT-GOOD-ODU-top-zflv/08NAT-GOOD-ODU-top-zflv-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08NAT-GOOD-ODU-top-zflv/08NAT-GOOD-ODU-top-zflv-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/1bc9e289-8047-5b1e-8767-de7eff655949",
+      "url": "https://www.nytimes.com/2026/01/07/world/europe/trump-greenland-denmark-us-defense-pact.html",
+      "id": 100000010626751,
+      "asset_id": 100000010626751,
+      "source": "New York Times",
+      "published_date": "2026-01-07",
+      "updated": "2026-01-08 10:46:02",
+      "section": "World",
+      "subsection": "Europe",
+      "nytdsection": "world",
+      "adx_keywords": "United States International Relations;United States Defense and Military Forces;Military Bases and Installations;Cold War Era;World War II (1939-45);internal-open-access-from-nl;Rubio, Marco;Trump, Donald J;Greenland;Denmark;Arctic Regions",
+      "column": null,
+      "byline": "By Jeffrey Gettleman, Amelia Nierenberg and Maya Tekeli",
+      "type": "Article",
+      "title": "Buy Greenland? Take It? Why? An Old Pact Already Gives Trump a Free Hand.",
+      "abstract": "Analysts say the Cold War agreement allows the president to increase the American military presence almost at will.",
+      "des_facet": [
+        "United States International Relations",
+        "United States Defense and Military Forces",
+        "Military Bases and Installations",
+        "Cold War Era",
+        "World War II (1939-45)",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Rubio, Marco",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Greenland",
+        "Denmark",
+        "Arctic Regions"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "The remnants of an American air base on Greenland called Bluie East Two, which was built during World War II. ",
+          "copyright": "Ivor Prickett for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07int-greenland-defense-1-fwgv/07int-greenland-defense-1-fwgv-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07int-greenland-defense-1-fwgv/07int-greenland-defense-1-fwgv-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/07/multimedia/07int-greenland-defense-1-fwgv/07int-greenland-defense-1-fwgv-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/6160c499-77e2-5eef-8ad2-1d77b2b40219",
+      "url": "https://www.nytimes.com/2026/01/12/us/politics/us-boat-attacks-law.html",
+      "id": 100000010637627,
+      "asset_id": 100000010637627,
+      "source": "New York Times",
+      "published_date": "2026-01-12",
+      "updated": "2026-01-13 08:48:46",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "United States Defense and Military Forces;Military Aircraft;War Crimes, Genocide and Crimes Against Humanity;United States Politics and Government;Smuggling;Drug Cartels;Drug Abuse and Traffic;internal-open-access-from-nl;Hegseth, Pete;Trump, Donald J;Defense Department;United States Special Operations Command;Venezuela",
+      "column": null,
+      "byline": "By Charlie Savage, Eric Schmitt, John Ismay, Julian E. Barnes, Riley Mellen and Christiaan Triebert",
+      "type": "Article",
+      "title": "U.S. Attacked Boat With Aircraft That Looked Like a Civilian Plane",
+      "abstract": "Even accepting the Trump administration’s claim that there is an armed conflict with suspected drug runners, the laws of war bar “perfidy.”",
+      "des_facet": [
+        "United States Defense and Military Forces",
+        "Military Aircraft",
+        "War Crimes, Genocide and Crimes Against Humanity",
+        "United States Politics and Government",
+        "Smuggling",
+        "Drug Cartels",
+        "Drug Abuse and Traffic",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [
+        "Defense Department",
+        "United States Special Operations Command"
+      ],
+      "per_facet": [
+        "Hegseth, Pete",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Venezuela"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Defense Secretary Pete Hegseth in the Capitol last week.",
+          "copyright": "Kenny Holston/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/12/multimedia/12dc-secret-plane-fljt/12dc-secret-plane-fljt-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/4a018d0b-5a59-52da-9cf1-79742326bd07",
+      "url": "https://www.nytimes.com/2026/01/06/us/politics/lindsey-halligan-virginia-federal-judge.html",
+      "id": 100000010627703,
+      "asset_id": 100000010627703,
+      "source": "New York Times",
+      "published_date": "2026-01-06",
+      "updated": "2026-01-07 23:33:13",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Federal Courts (US);Decisions and Verdicts;United States Politics and Government;United States Attorneys;Novak, David J (1961- );Currie, Cameron McGowan;Halligan, Lindsey;Trump, Donald J;Justice Department",
+      "column": null,
+      "byline": "By Alan Feuer",
+      "type": "Article",
+      "title": "Judge Orders Trump Loyalist to Explain Why She Has Kept U.S. Attorney Title",
+      "abstract": "The ruling was the most robust effort to date to press the prosecutor, Lindsey Halligan, on why she has continued to serve as the U.S. attorney, despite an order throwing out her appointment.",
+      "des_facet": [
+        "Federal Courts (US)",
+        "Decisions and Verdicts",
+        "United States Politics and Government",
+        "United States Attorneys"
+      ],
+      "org_facet": [
+        "Justice Department"
+      ],
+      "per_facet": [
+        "Novak, David J (1961- )",
+        "Currie, Cameron McGowan",
+        "Halligan, Lindsey",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "A federal judge ordered Lindsey Halligan to explain why she continued to lay claim to her title after a different judge had determined that she was unlawfully appointed.",
+          "copyright": "Marco Bello/Agence France-Presse — Getty Images",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06dc-halligan-gzbm/06dc-halligan-gzbm-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06dc-halligan-gzbm/06dc-halligan-gzbm-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/06/multimedia/06dc-halligan-gzbm/06dc-halligan-gzbm-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/b8ba3b1c-6ea7-506c-a590-edaea92c3381",
+      "url": "https://www.nytimes.com/2026/01/09/world/americas/trump-venezuela-machado-nobel-prize.html",
+      "id": 100000010633861,
+      "asset_id": 100000010633861,
+      "source": "New York Times",
+      "published_date": "2026-01-09",
+      "updated": "2026-01-09 10:20:57",
+      "section": "World",
+      "subsection": "Americas",
+      "nytdsection": "world",
+      "adx_keywords": "Awards, Decorations and Honors;US-Venezuela Conflict (2025- );Nobel Prizes;Machado, Maria Corina;Trump, Donald J;United States;Venezuela",
+      "column": null,
+      "byline": "By Lynsey Chutel",
+      "type": "Article",
+      "title": "After Machado Offers Her Nobel, Trump Says It Would Be an ‘Honor’ to Accept It",
+      "abstract": "President Trump indicated that he would meet the Venezuelan opposition leader María Corina Machado. Last year, she won the Nobel Peace Prize, an award he covets.",
+      "des_facet": [
+        "Awards, Decorations and Honors",
+        "US-Venezuela Conflict (2025- )",
+        "Nobel Prizes"
+      ],
+      "org_facet": [],
+      "per_facet": [
+        "Machado, Maria Corina",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "United States",
+        "Venezuela"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "María Corina Machado, Venezuela’s opposition leader, at an election rally in Caracas in 2024.",
+          "copyright": "Adriana Loureiro Fernandez for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/09/multimedia/09us-venezuela-trump-hannity-btmk/09us-venezuela-trump-hannity-btmk-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/09/multimedia/09us-venezuela-trump-hannity-btmk/09us-venezuela-trump-hannity-btmk-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/09/multimedia/09us-venezuela-trump-hannity-btmk/09us-venezuela-trump-hannity-btmk-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/997c8be0-9a9f-5685-adc2-a0d2dfc61a6c",
+      "url": "https://www.nytimes.com/2026/01/08/us/politics/federal-agents-shooting-portland.html",
+      "id": 100000010633263,
+      "asset_id": 100000010633263,
+      "source": "New York Times",
+      "published_date": "2026-01-08",
+      "updated": "2026-01-09 07:44:57",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Immigration Detention;Traffic Accidents and Safety;Police Brutality, Misconduct and Shootings;United States Politics and Government;Border Patrol (US);Portland (Ore)",
+      "column": null,
+      "byline": "By Anna Griffin, Hamed Aleaziz and Thomas Fuller",
+      "type": "Article",
+      "title": "Federal Agents Shoot 2 During Traffic Stop in Portland, Ore.",
+      "abstract": "The shooting came as Minneapolis grappled with a federal agent’s killing of a woman a day earlier, prompting calls from local leaders for an end to the Trump administration’s immigration crackdown.",
+      "des_facet": [
+        "Immigration Detention",
+        "Traffic Accidents and Safety",
+        "Police Brutality, Misconduct and Shootings",
+        "United States Politics and Government"
+      ],
+      "org_facet": [
+        "Border Patrol (US)"
+      ],
+      "per_facet": [],
+      "geo_facet": [
+        "Portland (Ore)"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Police officers blocked off an area near where victims of a shooting involving federal agents were found in Portland, Ore., on Thursday.",
+          "copyright": "Jordan Gale for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-portland-ice-jg-1-mthf/08nat-portland-ice-jg-1-mthf-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-portland-ice-jg-1-mthf/08nat-portland-ice-jg-1-mthf-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08nat-portland-ice-jg-1-mthf/08nat-portland-ice-jg-1-mthf-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/8cb48c89-e7cf-5533-bee8-4c9960d4257b",
+      "url": "https://www.nytimes.com/2026/01/05/us/politics/stephen-miller-greenland-venezuela.html",
+      "id": 100000010626014,
+      "asset_id": 100000010626014,
+      "source": "New York Times",
+      "published_date": "2026-01-05",
+      "updated": "2026-01-06 23:05:32",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "United States International Relations;US-Venezuela Conflict (2025- );Miller, Stephen (1985- );Trump, Donald J;North Atlantic Treaty Organization;Greenland;Denmark;Venezuela",
+      "column": null,
+      "byline": "By Chris Cameron",
+      "type": "Article",
+      "title": "Stephen Miller Asserts U.S. Has Right to Take Greenland",
+      "abstract": "In a CNN interview, the Trump aide also echoed the president’s intent to run Venezuela as he laid out a case for the United States to control weaker states by flexing its military might.",
+      "des_facet": [
+        "United States International Relations",
+        "US-Venezuela Conflict (2025- )"
+      ],
+      "org_facet": [
+        "North Atlantic Treaty Organization"
+      ],
+      "per_facet": [
+        "Miller, Stephen (1985- )",
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Greenland",
+        "Denmark",
+        "Venezuela"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "Stephen Miller, the White House deputy chief of staff, at the White House last year. Mr. Miller’s remarks were part of a broader rhetorical push in interviews to justify American imperialism and a vision for a new world order.",
+          "copyright": "Anna Rose Layden for The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/05dc-miller-tqhj/05dc-miller-tqhj-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/05dc-miller-tqhj/05dc-miller-tqhj-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/05dc-miller-tqhj/05dc-miller-tqhj-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/e0d8c4b2-28b5-59e7-baf1-42f3fbcaf45d",
+      "url": "https://www.nytimes.com/2026/01/08/us/politics/trump-interview-power-morality.html",
+      "id": 100000010631254,
+      "asset_id": 100000010631254,
+      "source": "New York Times",
+      "published_date": "2026-01-08",
+      "updated": "2026-01-11 15:55:04",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "Presidential Power (US);United States Politics and Government;United States International Relations;US-Venezuela Conflict (2025- );Russian Invasion of Ukraine (2022);Trump, Donald J;Maduro, Nicolas;Putin, Vladimir V;Xi Jinping;North Atlantic Treaty Organization;Venezuela;Russia;Ukraine;China;Europe",
+      "column": null,
+      "byline": "By David E. Sanger, Tyler Pager, Katie Rogers and Zolan Kanno-Youngs",
+      "type": "Article",
+      "title": "Trump Lays Out a Vision of Power Restrained Only by ‘My Own Morality’",
+      "abstract": "On topic after topic, President Trump made clear that he would be the arbiter of any limits to his authorities, not international law or treaties.",
+      "des_facet": [
+        "Presidential Power (US)",
+        "United States Politics and Government",
+        "United States International Relations",
+        "US-Venezuela Conflict (2025- )",
+        "Russian Invasion of Ukraine (2022)"
+      ],
+      "org_facet": [
+        "North Atlantic Treaty Organization"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Maduro, Nicolas",
+        "Putin, Vladimir V",
+        "Xi Jinping"
+      ],
+      "geo_facet": [
+        "Venezuela",
+        "Russia",
+        "Ukraine",
+        "China",
+        "Europe"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "",
+          "copyright": "Doug Mills/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08dc-trump-power-sub-qpzl/08dc-trump-power-sub-qpzl-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08dc-trump-power-sub-qpzl/08dc-trump-power-sub-qpzl-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08dc-trump-power-sub-qpzl/08dc-trump-power-sub-qpzl-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/1005da5d-6b26-5810-85b6-19ef06124381",
+      "url": "https://www.nytimes.com/2026/01/11/movies/golden-globes-winners-list.html",
+      "id": 100000010625426,
+      "asset_id": 100000010625426,
+      "source": "New York Times",
+      "published_date": "2026-01-11",
+      "updated": "2026-01-12 22:27:13",
+      "section": "Movies",
+      "subsection": "",
+      "nytdsection": "movies",
+      "adx_keywords": "Movies;Golden Globes (Awards);Television;Actors and Actresses;Podcasts",
+      "column": null,
+      "byline": "By Shivani Gonzalez",
+      "type": "Article",
+      "title": "Golden Globes Winners: The Complete List",
+      "abstract": "The winning films, TV shows, actors and production teams at the 2026 Golden Globe Awards.",
+      "des_facet": [
+        "Movies",
+        "Golden Globes (Awards)",
+        "Television",
+        "Actors and Actresses",
+        "Podcasts"
+      ],
+      "org_facet": [],
+      "per_facet": [],
+      "geo_facet": [],
+      "media": [],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/1ad33669-6d69-5022-a2d0-35fa63768ae6",
+      "url": "https://www.nytimes.com/2026/01/08/us/politics/trump-minnesota-ice-shooting-video.html",
+      "id": 100000010631141,
+      "asset_id": 100000010631141,
+      "source": "New York Times",
+      "published_date": "2026-01-08",
+      "updated": "2026-01-08 21:29:21",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "United States Politics and Government;Video Recordings, Downloads and Streaming;Police Brutality, Misconduct and Shootings;Trump, Donald J;Immigration and Customs Enforcement (US);Minneapolis (Minn)",
+      "column": null,
+      "byline": "By Zolan Kanno-Youngs",
+      "type": "Article",
+      "title": "We Pressed Trump on His Conclusion About the ICE Shooting. Here’s What He Said.",
+      "abstract": "The exchange was a glimpse into the president’s reflexive defense of his federal crackdown on immigration.",
+      "des_facet": [
+        "United States Politics and Government",
+        "Video Recordings, Downloads and Streaming",
+        "Police Brutality, Misconduct and Shootings"
+      ],
+      "org_facet": [
+        "Immigration and Customs Enforcement (US)"
+      ],
+      "per_facet": [
+        "Trump, Donald J"
+      ],
+      "geo_facet": [
+        "Minneapolis (Minn)"
+      ],
+      "media": [],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://interactive/10e1ef78-9a02-5855-bbda-8847b98915f6",
+      "url": "https://www.nytimes.com/interactive/2026/travel/places-to-travel-destinations-2026.html",
+      "id": 100000010590545,
+      "asset_id": 100000010590545,
+      "source": "New York Times",
+      "published_date": "2026-01-05",
+      "updated": "2026-01-08 12:16:25",
+      "section": "Travel",
+      "subsection": "",
+      "nytdsection": "travel",
+      "adx_keywords": "vis-design;internal-disable-fab;Travel and Vacations;Winnie-the-Pooh (Fictional Character);internal-open-access-from-nl;Inhotim Institute;Philadelphia (Pa);Warsaw (Poland);Bangkok (Thailand);Costa Rica;India;Dallas (Tex);Oran (Algeria);Route 66;Saba (Netherlands Antilles);Barcelona (Spain);Nepal;Bayreuth (Germany);Rocky Mountains;Top End (Australia);Penang (Malaysia);Los Angeles (Calif);Nagasaki (Japan);Italy;Memphis (Tenn);Armenia;Valencia (Spain);Madrid (Spain);Seychelles Islands;Iceland;Sanibel Island (Fla);Captiva Island (Fla);Chicago (Ill);Norway;Dominican Republic;Portland (Ore);Kyrgyzstan;Assisi (Italy);Arctic National Wildlife Refuge;Vietnam;Queretaro (Mexico);Medora (ND);Philippines;Greece;Guyana;Utah;Yunnan Province (China);Bentonville (Ark);Chile;Genoa (Italy);South Korea;Japan;Ecuador;Tanzania;Melbourne (Australia);Virginia Beach (Va);Big Sur (Calif);Denmark",
+      "column": null,
+      "byline": "",
+      "type": "Interactive",
+      "title": "52 Places to Go in 2026",
+      "abstract": "Our list for the new year features an eclipse, a revolution and a tiger reserve. What’s on yours?",
+      "des_facet": [
+        "vis-design",
+        "internal-disable-fab",
+        "Travel and Vacations",
+        "Winnie-the-Pooh (Fictional Character)",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [
+        "Inhotim Institute"
+      ],
+      "per_facet": [],
+      "geo_facet": [
+        "Philadelphia (Pa)",
+        "Warsaw (Poland)",
+        "Bangkok (Thailand)",
+        "Costa Rica",
+        "India",
+        "Dallas (Tex)",
+        "Oran (Algeria)",
+        "Route 66",
+        "Saba (Netherlands Antilles)",
+        "Barcelona (Spain)",
+        "Nepal",
+        "Bayreuth (Germany)",
+        "Rocky Mountains",
+        "Top End (Australia)",
+        "Penang (Malaysia)",
+        "Los Angeles (Calif)",
+        "Nagasaki (Japan)",
+        "Italy",
+        "Memphis (Tenn)",
+        "Armenia",
+        "Valencia (Spain)",
+        "Madrid (Spain)",
+        "Seychelles Islands",
+        "Iceland",
+        "Sanibel Island (Fla)",
+        "Captiva Island (Fla)",
+        "Chicago (Ill)",
+        "Norway",
+        "Dominican Republic",
+        "Portland (Ore)",
+        "Kyrgyzstan",
+        "Assisi (Italy)",
+        "Arctic National Wildlife Refuge",
+        "Vietnam",
+        "Queretaro (Mexico)",
+        "Medora (ND)",
+        "Philippines",
+        "Greece",
+        "Guyana",
+        "Utah",
+        "Yunnan Province (China)",
+        "Bentonville (Ark)",
+        "Chile",
+        "Genoa (Italy)",
+        "South Korea",
+        "Japan",
+        "Ecuador",
+        "Tanzania",
+        "Melbourne (Australia)",
+        "Virginia Beach (Va)",
+        "Big Sur (Calif)",
+        "Denmark"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "",
+          "caption": "",
+          "copyright": "Hiroko Masuike/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/places-to-go-2026-promo/places-to-go-2026-promo-thumbStandard-v2.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/places-to-go-2026-promo/places-to-go-2026-saba-hcqj-mediumThreeByTwo210-v2.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/05/multimedia/places-to-go-2026-promo/places-to-go-2026-saba-hcqj-mediumThreeByTwo440-v2.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    },
+    {
+      "uri": "nyt://article/ea6dc34d-21ea-56be-9ccf-0b3e39a51040",
+      "url": "https://www.nytimes.com/2026/01/11/us/politics/jerome-powell-fed-inquiry-trump.html",
+      "id": 100000010637898,
+      "asset_id": 100000010637898,
+      "source": "New York Times",
+      "published_date": "2026-01-11",
+      "updated": "2026-01-13 01:00:41",
+      "section": "U.S.",
+      "subsection": "Politics",
+      "nytdsection": "u.s.",
+      "adx_keywords": "United States Politics and Government;Banking and Financial Institutions;Restoration and Renovation;Interest Rates;internal-open-access-from-nl;Trump, Donald J;Powell, Jerome H;Pirro, Jeanine;Federal Reserve System;Justice Department",
+      "column": null,
+      "byline": "By Glenn Thrush and Colby Smith",
+      "type": "Article",
+      "title": "Federal Prosecutors Open Investigation Into Fed Chair Powell",
+      "abstract": "The investigation, which is said to center on renovations of the Federal Reserve’s headquarters in Washington, is an escalation of the president’s long-running pressure campaign on Jerome H. Powell.",
+      "des_facet": [
+        "United States Politics and Government",
+        "Banking and Financial Institutions",
+        "Restoration and Renovation",
+        "Interest Rates",
+        "internal-open-access-from-nl"
+      ],
+      "org_facet": [
+        "Federal Reserve System",
+        "Justice Department"
+      ],
+      "per_facet": [
+        "Trump, Donald J",
+        "Powell, Jerome H",
+        "Pirro, Jeanine"
+      ],
+      "geo_facet": [],
+      "media": [
+        {
+          "type": "image",
+          "subtype": "photo",
+          "caption": "President Trump, left, and the Federal Reserve chair, Jerome Powell, right, touring the renovation site at the central bank’s headquarters in Washington in July.",
+          "copyright": "Haiyun Jiang/The New York Times",
+          "approved_for_syndication": 1,
+          "media-metadata": [
+            {
+              "url": "https://static01.nyt.com/images/2026/01/11/multimedia/11dc-powell-bclz/11dc-powell-bclz-thumbStandard.jpg",
+              "format": "Standard Thumbnail",
+              "height": 75,
+              "width": 75
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/11/multimedia/11dc-powell-bclz/11dc-powell-bclz-mediumThreeByTwo210.jpg",
+              "format": "mediumThreeByTwo210",
+              "height": 140,
+              "width": 210
+            },
+            {
+              "url": "https://static01.nyt.com/images/2026/01/11/multimedia/11dc-powell-bclz/11dc-powell-bclz-mediumThreeByTwo440.jpg",
+              "format": "mediumThreeByTwo440",
+              "height": 293,
+              "width": 440
+            }
+          ]
+        }
+      ],
+      "eta_id": 0
+    }
+  ]
+}
